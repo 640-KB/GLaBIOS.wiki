@@ -1,3 +1,5 @@
+# Welcome to the GLaBIOS wiki
+
 This section is notably under construction.
 
 ### FAQ

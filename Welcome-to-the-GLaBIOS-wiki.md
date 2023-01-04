@@ -1,5 +1,7 @@
 This section is notably under construction.
 
+### FAQ
+
 [Post Beep Codes](POST-Beep-Codes)
 
 [Hardware Questions](Hardware-Issues)

@@ -4,8 +4,8 @@ This section is notably under construction.
 
 ### FAQ
 
-[Post Beep Codes](POST-Beep-Codes)
+[Post Error Message](POST-Beep-Codes)
 
 [Hardware Questions](Hardware-Issues)
 
-[EEPROM info](Making-EPROMs)
+[Making ROMs](Making-EPROMs)

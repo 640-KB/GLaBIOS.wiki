@@ -20,7 +20,7 @@ In the event of a detected hardware failure or configuration issue that prevents
 
 These error may be displayed on screen, and do not prevent the computer from booting.
 
-| Code | Message | [PC/XT Code](https://www.[minuszerodegrees.net](https://www.minuszerodegrees.net/5160/post/5160%20-%20POST%20-%20Some%20errors.htm)/5160/post/5160%20-%20POST%20-%20Some%20errors.htm) | Error | Action |
+| Code | Message | [PC/XT Code](https://www.minuszerodegrees.net/5160/post/5160%20-%20POST%20-%20Some%20errors.htm)| Error | Action |
 | --- | :--- |  :--- | :--------- | :--------- |
 | `4000` | `KB`  | `301` | Keyboard Controller Error | Suspect motherboard
 | `2000` | `Key` | `301` | Key stuck or reset failed | Suspect keyboard

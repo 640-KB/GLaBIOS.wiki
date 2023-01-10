@@ -20,11 +20,11 @@ In the event of a detected hardware failure or configuration issue that prevents
 
 These error may be displayed on screen, and do not prevent the computer from booting.
 
-| Code | Message | Error | Action |
-| --- | :--- | :--------- | :--------- |
-| `4000` | `KB` | Keyboard Controller Error | Suspect motherboard
-| `2000` | `Key` | Key stuck or reset failed | Suspect keyboard
-| `1000` | `FDC` | Floppy Drive Controller Error | Suspect floppy drive controller, or not installed
-| `0800` | `FDD` | Floppy Drive Seek Error | Suspect floppy drive, or not installed
-| `0400` | `DMA` | DMA TC0 error | Suspect 8237A, not installed or incompatible chipset
-| `0200` | `RAM` | Memory error | Suspect bad RAM. Failed chip can be identified using [address and bit indicator](http://minuszerodegrees.net/5160/ram/5160_ram_201_error_breakdown.jpg) on screen
+| Code | Message | [PC/XT Code](https://www.[minuszerodegrees.net](https://www.minuszerodegrees.net/5160/post/5160%20-%20POST%20-%20Some%20errors.htm)/5160/post/5160%20-%20POST%20-%20Some%20errors.htm) | Error | Action |
+| --- | :--- |  :--- | :--------- | :--------- |
+| `4000` | `KB`  | `301` | Keyboard Controller Error | Suspect motherboard
+| `2000` | `Key` | `301` | Key stuck or reset failed | Suspect keyboard
+| `1000` | `FDC` | `601` | Floppy Drive Controller Error | Suspect floppy drive controller, or not installed
+| `0800` | `FDD` | `601` | Floppy Drive Seek Error | Suspect floppy drive, or not installed
+| `0400` | `DMA` | `101` | DMA TC0 error | Suspect 8237A, not installed or incompatible chipset
+| `0200` | `RAM` | `201` | Memory error | Suspect bad RAM. Failed chip can be identified using [address and bit indicator](http://minuszerodegrees.net/5160/ram/5160_ram_201_error_breakdown.jpg) on screen

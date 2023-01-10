@@ -1,3 +1,5 @@
+## Post Beep Codes
+
 In the event of a detected hardware failure or configuration issue that prevents boot, GLaBIOS will beep a series of notes alternating between short and long beeps.
 
 | Short | Long| Error | Action |
@@ -14,7 +16,7 @@ In the event of a detected hardware failure or configuration issue that prevents
 | 1 | 4	| Base RAM (0-16KB) parity error | ""
 | 3 | 3	| Error loading video adapter ROM | Motherboard selects custom/other video card but not installed (or ROM corrupt)
 
-### Post Error Messages
+## Post Error Messages
 
 These error may be displayed on screen, and do not prevent the computer from booting.
 

@@ -4,9 +4,7 @@ The [BIOS image](https://github.com/640-KB/GLaBIOS/releases) is 8 KiB (same as t
 
 ### E/EPROM types
 
-[This page](https://www.minuszerodegrees.net/bios/bios.htm) discusses options for suitable ROMs.  TL866II Plus Programmer is a widely used option for writing these.
-
-#### Known tested and working:
+[This page](https://www.minuszerodegrees.net/bios/bios.htm) discusses options for suitable ROMs.  TL866II Plus Programmer is a widely used option for writing these. Known tested and working IC types:
 
 **EPROMs:**
 - 2764 (8 KiB)
@@ -14,6 +12,10 @@ The [BIOS image](https://github.com/640-KB/GLaBIOS/releases) is 8 KiB (same as t
 **EEPROMs:**
 - [ATMEL 28C64/28C64B](https://mou.sr/3VZ2SwX) (8 KiB)
 - Winbond W27E257 (32 KiB - repeat image four times)
+
+#### 5150
+
+The 5150 uses a 24 pin ROM. [This page](https://minuszerodegrees.net/5150/motherboard/IBM%205150%20motherboard%20-%20Use%20of%202364%20adapter.htm) discusses options for adapters compatible types. The [23XX adapter](http://www.go4retro.com/products/23xx-adapter/) mentioned has been tested with GLaBIOS and known to work.
 
 ### ROM BASIC
 

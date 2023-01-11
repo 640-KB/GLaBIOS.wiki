@@ -6,6 +6,6 @@ This section is notably under construction.
 
 [Post Error Message](POST-Error-Messages)
 
-[Hardware Questions](Hardware-Issues)
+[Hardware Questions](Hardware-Known-Issues)
 
 [Making ROMs](Making-EPROMs)

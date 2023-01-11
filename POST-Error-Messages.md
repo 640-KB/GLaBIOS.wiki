@@ -1,6 +1,6 @@
 ## Post Beep Codes
 
-In the event of a detected hardware failure or configuration issue that prevents boot, GLaBIOS will beep a series of notes alternating between short and long beeps.
+In the event of a detected hardware failure or configuration issue that prevents boot, GLaBIOS will beep a series of notes alternating between short and long beeps. Note: the error codes will be summed together if there are multiple.
 
 | Short | Long | Error | Action |
 | :---: | :--: | :---- | :----- |

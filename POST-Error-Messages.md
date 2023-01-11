@@ -14,7 +14,7 @@ In the event of a detected hardware failure or configuration issue that prevents
 | 5 | 3	| PIC test interrupt failed | ""
 | 1 | 3	| Base RAM (0-16KB) read/write error | First 16 KiB of memory is bad (cannot continue boot)
 | 1 | 4	| Base RAM (0-16KB) parity error | ""
-| 3 | 3	| Error loading video adapter ROM | Motherboard selects custom/other video card but not installed (video adapter's ROM failed to load)
+| 3 | 3	| Error loading video adapter ROM | Motherboard selects custom/other video card but not installed (or video adapter's ROM failed to load)
 
 ## Post Error Messages
 

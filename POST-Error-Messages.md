@@ -1,6 +1,6 @@
 ## Post Beep Codes
 
-In the event of a detected hardware failure or configuration issue that prevents boot, GLaBIOS will beep a series of notes alternating between short and long beeps. Note: the error codes will be summed together if there are multiple.
+In the event of a detected hardware failure or configuration issue that prevents boot, GLaBIOS will beep a series of notes alternating between short and long beeps.
 
 | Short | Long | Error | Action |
 | :---: | :--: | :---- | :----- |
@@ -18,7 +18,7 @@ In the event of a detected hardware failure or configuration issue that prevents
 
 ## Post Error Messages
 
-These error may be displayed on screen, and do not prevent the computer from booting.
+These error may be displayed on screen, and do not prevent the computer from booting. Note: the error codes will be summed together if there are multiple.
 
 | Code   | Message | [PC/XT](https://www.minuszerodegrees.net/5160/post/5160%20-%20POST%20-%20Some%20errors.htm)| Error | Action |
 | :----: | :------ | :---: | --------- | --------- |

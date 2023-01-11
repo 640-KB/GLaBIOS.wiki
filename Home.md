@@ -4,7 +4,7 @@ This section is notably under construction.
 
 ### FAQ
 
-[Post Error Message](POST-Beep-Codes)
+[Post Error Message](POST-Error-Messages)
 
 [Hardware Questions](Hardware-Issues)
 

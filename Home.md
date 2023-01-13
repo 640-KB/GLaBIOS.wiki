@@ -9,3 +9,5 @@ This section is notably under construction.
 [Hardware Questions](Hardware-Known-Issues)
 
 [Making ROMs](Making-ROMs)
+
+[Can I use a high density floppy drive?](High-Density-Floppy)

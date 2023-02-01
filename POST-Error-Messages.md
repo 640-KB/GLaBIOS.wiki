@@ -22,7 +22,7 @@ These error may be displayed on screen, and do not prevent the computer from boo
 
 | Code   | Message | [PC/XT](https://www.minuszerodegrees.net/5160/post/5160%20-%20POST%20-%20Some%20errors.htm)| Error | Action |
 | :----: | :------ | :---: | --------- | --------- |
-| `4000` | `KB`    | `301` | Keyboard Controller Error | Suspect motherboard
+| `4000` | `KB`    | `301` | Keyboard Controller Error | Keyboard lock is on or suspect motherboard
 | `2000` | `Key`   | `301` | Key stuck or reset failed | Suspect keyboard
 | `1000` | `FDC`   | `601` | Floppy Controller Error | Suspect floppy controller, or not installed
 | `0800` | `FDD`   | `601` | Floppy Drive Seek Error | Suspect floppy drive, or not installed

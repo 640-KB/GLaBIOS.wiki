@@ -1,4 +1,4 @@
-Companion ROMs are option ROMs that add additional features and support to any standard BIOS.
+[GLaBIOS](https://github.com/640-KB/GLaBIOS) Companion ROMs are PC [Option ROMs](https://en.wikipedia.org/wiki/Option_ROM) that add additional features and support to any standard BIOS.
 
 ## Available:
 

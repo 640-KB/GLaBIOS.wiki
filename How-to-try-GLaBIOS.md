@@ -2,7 +2,11 @@
 
 Here is how to [make your own ROM/EPROM/EEPROM](https://github.com/640-KB/GLaBIOS/wiki/Making-ROMs).
 
-#### Emulators
+### Try it live!
+- [MartyPC](https://dbalsom.github.io/martypc/web/player.html?title=freedos)
+- [VirtualXT](https://phix.itch.io/virtualxt)
+
+#### Recommended Emulators
 
 - [MartyPC](https://github.com/dbalsom/martypc)
 - [VirtualXT](https://phix.itch.io/virtualxt)

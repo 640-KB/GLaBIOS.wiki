@@ -24,3 +24,7 @@ You may also specify CPU and ARCH types on the command line:
 
 1. Convert EXE manually by removing the EXE header (the first 512 bytes of the EXE file) and extracting the last 8 KiB
 2. Calculate [8-bit checksum byte](https://en.wikipedia.org/wiki/Checksum#Sum_complement) and insert into relative file offset `1FFF` in GLABIOS.ROM. The low byte of sum of all bytes should equal `0`.
+
+### MASM 6 note:
+
+Due to differences between MASM 5 and MASM 6, the MACROs that ensure that fixed ORGs are not exceeded [do not work correctly on MASM 6](https://github.com/640-KB/GLaBIOS/issues/31) and as a result it is possible to end up with a broken ROM build if certain build options are enabled together.  If you are experimenting with build options, it's recommended to build with MASM 5 to ensure there is sufficient code space for that custom build type.

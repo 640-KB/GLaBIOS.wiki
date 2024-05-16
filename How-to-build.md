@@ -16,6 +16,11 @@ You may also specify CPU and ARCH types on the command line:
 * MASM 5: `MASM /L /DCPU_TYPE="8" /DARCH_TYPE="T" GLABIOS;`
 * MASM 6: `ML.EXE /I. /Fl /Zm  /DCPU_TYPE='8' /DARCH_TYPE='T' /c GLABIOS.ASM` 
 
+#### TASM:
+
+1. `TASM GLABIOS.ASM` (note: add `/l` or `/la` to create the `.lst` listing file).  
+2. `LINK GLABIOS;`  Using DOS `LINK.EXE` is recommended.
+
 #### Create ROM binary:
 
 3. Run `GLA2ROM GLABIOS` (included in `src` folder) to convert to an 8 KiB ROM file.

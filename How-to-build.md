@@ -1,8 +1,8 @@
-GLaBIOS is built using MASM 5.0 or MASM 6.1. Note: MASM 5.1 has some [issues](https://github.com/640-KB/GLaBIOS/issues/32) that cause problems with the build process so is not recommended.
+GLaBIOS can be built using MASM 5, MASM 6.1 or TASM.
 
 ### Build Process:
 
-#### MASM 5.0:
+#### MASM 5.x:
 
 1. `MASM GLABIOS;` (note: add `/L` to create the `.LST` listing file).  
 2. `LINK GLABIOS;`  Will create GLABIOS.EXE.

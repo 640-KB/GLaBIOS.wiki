@@ -26,5 +26,7 @@ These error may be displayed on screen, and do not prevent the computer from boo
 | `2000` | `Key`   | `301` | Key stuck or reset failed | Suspect keyboard
 | `1000` | `FDC`   | `601` | Floppy Controller Error | Suspect floppy controller, or not installed
 | `0800` | `FDD`   | `601` | Floppy Drive Seek Error | Suspect floppy drive, or not installed
-| `0400` | `DMA`   | `101` | DMA TC0 error | Suspect 8237A, DMA not installed or incompatible chipset
+| `0400` | `DMA`   | `101` | DMA TC0 error | Suspect 8237A, DMA not installed or incompatible chipset. _**see note_
 | `0200` | `RAM`   | `201` | Memory error | Suspect bad RAM. Failed chip can be identified using [address and bit indicator](http://minuszerodegrees.net/5160/ram/5160_ram_201_error_breakdown.jpg) on screen
+
+** This could also happen if the DMA controller does not complete at least one counter cycle before memory test is complete, which may occur if there is a very small amount of memory installed (64KB or less). This test is disabled by default on the 5150 for this reason.

@@ -23,7 +23,7 @@ You may also specify CPU and ARCH types on the command line:
 
 #### Create ROM binary:
 
-3. Run `GLA2ROM GLABIOS` (included in `src` folder) to convert to an 8 KiB ROM file.
+3. Run `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src` folder) to convert to an 8 KiB ROM file.
 
 **Alternate step 3:**
 

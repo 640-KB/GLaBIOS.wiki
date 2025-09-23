@@ -138,7 +138,6 @@ These run your system way out of spec. You have been warned.
 | `POST_FD_COUNT` | `1` | show floppy drive count on POST |
 | `POST_GLADOS` | `0` | say "Starting GLaDOS..." on boot |
 | `POST_HD_COUNT` | `1` | show hard drive count and params on POST |
-
 | `POST_THEME` | `1` | color theme for POST screen (see below) |
 | `POST_VID_HGC` | `0` | `1`=If a Hercules adapter is detected, display "`HGC`" (can slow down POST if standard MDA is installed)<br>`0`=Display "`MDA`" for MDA or Herc|
 | `POST_VIDEO_TYPE` | `1` | show the video adapter type on POST |

@@ -21,10 +21,10 @@ These are based on one of the above types but slightly vary in configuration
 
 | `ARCH_SUB_TYPE` | Architecture | Sub-type of | Description |
 | :--- | :----- | :----- | :----- |
-| `ARCH_5160v2` | PC 5160v2/v3 | `ARCH_5160` ||
+| `ARCH_5160v2` | PC 5160v2/v3 | `ARCH_5160` | Reserved (unused) |
 | `ARCH_M88` | micro_8088/NuXT | `ARCH_FE2010` ||
+| `ARCH_NEST` | Juko Nest N3 | `ARCH_TD3300` | 8086/V30 |
 | `ARCH_VEN888` | Vendex 888-XT | `ARCH_TURBO` ||
-| `ARCH_NEST` | Juko Nest N3 | `ARCH_TD3300` ||
 | `ARCH_MARTY` | MartyPC Emulator | `ARCH_TURBO` ||
 | `ARCH_VIRTUALXT` | VirtualXT Emulator | `ARCH_TURBO` ||
 | `ARCH_MIST` | PCXT_MiSTer | `ARCH_EMU` | Experimental |

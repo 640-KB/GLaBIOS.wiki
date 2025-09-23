@@ -43,7 +43,7 @@ These are based on one of the above types but slightly vary in configuration.
 
 ### Turbo Type
 
-Some motherboards boot in Normal mode by default and the BIOS may or may not switch to Turbo speed on boot. Others invert this behavior where it appears reversed to the BIOS. Use these options to customize for your motherboard.
+Some motherboards boot in normal (slow) mode by default and the BIOS may or may not switch to Turbo speed on boot. Others invert this behavior where it appears reversed to the BIOS. Use these options to customize for your motherboard.
 
 | `TURBO_TYPE` | Description |
 | :--- | :----- |

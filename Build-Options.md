@@ -70,6 +70,7 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 
 | Option | Default | Description |
 |------------------| :--: | :------- |
+| `BASIC_ROM` | `1` | BASIC ROM support at `0F600h` |
 | `FDC_ADV_SEEK` | `1` | Cache drive head position in memory to reduce FDC I/O for sequential reads on same track. Can significantly improve read performance. |
 | `FDC_ENABLE` | `1` | `1`=Enable standard INT 13h floppy support<br>`0`=disable floppy support completely (use only if no floppy controller installed) |
 | `FDC_IPL_SW` | `0` | Use IPL switch (SW1-1) to indicate no floppy controller/drives are installed. This is the behavior as [5150](https://www.minuszerodegrees.net/5150/misc/5150_motherboard_switch_settings.htm) and some later high-density FDC BIOSes. |
@@ -82,7 +83,7 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 | `OPT_ROM_END` | `0FE00H` | Option ROM scan end segment. Default scan all segments between `C800`-`FD80` for option ROMs. |
 | `POST_CARD` | `0` | Enable POST codes on port `80H`, corresponding to [POST error beeps](https://github.com/640-KB/GLaBIOS/wiki/POST-Error-Messages) |
 | `POST_ERR_WAIT` | `1` | `1`=Wait for Any Key press to continue if there is a POST error<br>`0`=Only display error and continue booting |
-| `POST_HD_CHECK` | `1` | Enable POST hard drive drive count, size and geometry.<br>May be disabled if additional code space is required. |
+| `POST_HD_PARMS` | `1` | Enable POST hard drive drive count, size and geometry.<br>May be disabled if additional code space is required. |
 | `POST_OPT_ROM` | `1` | Show detected option ROM address and size.<br>May be disabled if additional code space is required. |
 | `RAM_PARITY` | `1` | Enable RAM parity checking. |
 | `RANDOM_TAGLINE` | `1` | Show a randomized pithy tagline. |
@@ -90,11 +91,10 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 
 ### Advanced options
 
-Advanced Options (may void your warranty)
+These options may be used by emulator developers or for specific hardware use cases. It is recommended to leave these as-is
 
 | Option | Default | Description |
 |------------------| :--: | :------- |
-| `BASIC_ROM` | `1` | BASIC ROM support at `0F600h` |
 | `DRAM_REFRESH` | `18` | DRAM refresh divisor use standard PC timing of 1.193 MHz/**18** = 66,287.87 Hz (see [`UNSAFE_REFRESH`](#hardware-hacks) ) |
 | `EXP_UNIT` | `0` | Init 5161 I/O Expansion Unit ([may not be necessary](https://minuszerodegrees.net/5161/misc/5161_not_supported.htm)) |
 | `FD_AUTO_DETECT` | `0` | Auto-detect number of floppy drives on systems that do not have drive count switches, such as FE2010 |
@@ -106,11 +106,12 @@ Advanced Options (may void your warranty)
 | `INIT_AT_KBC` | `0` | Init AT type KB controller. This is only necessary for EMM Homebrew and other projects that use an 8042 keyboard controller instead of PPI. |
 | `INIT_V40` | `0` | Init V40 config registers (only enable if V40 is installed) |
 | `INT_19_BOOT_HD` | `0` | Try IPL to floppy then hard drive (`80h`). This is only necessary if Hard Drive BIOS does not implement this behavior (very rare) |
-| `KB_BUF_BDA` | `0` | `1`=use start/end keyboard buffer pointers in BDA (`40:80-83`) (additional code bytes)<br>`0`=use standard fixed offsets (possible though unlikely compatibility issues) |
+| `KB_BUF_BDA` | `0` | `1`=Use start/end keyboard buffer pointers in BDA (`40:80-83`) (additional code bytes)<br>`0`=use standard fixed offsets (possible though unlikely compatibility issues) |
 | `KB_FILTER_SC` | `0` | Filter KB make/break code >= `70h` for non-standard keyboards that send incompatible key scan codes (ex: Book8088) |
 | `KB_HLT_WAIT` | `1` | Halt (`HLT`) CPU during KB `INT 16h` wait for input (see `FDC_HLT_WAIT`) |
 | `MBR_CHECK` | `0` | Verify magic number of DOS MBR on floppy disk at boot. Enabling can prevent booting disks with no standard MBR ID (`AA55H`) such as DOS 1.0. |
 | `MUSHROOM_HACK` | `0` | If the user PIT timer is stopped by uncommon software (ex `MUSHROOM.COM`), enable a workaround that does not require PIT for I/O delays (such as floppy drive operations) |
+| `POST_HD_CHECK` | `1` | Probe POST HD drive geometry and size. Some older WD controller ROMs (version 62-000043-0xx) have bugs causing INT 13h function to fail during POST so this option should be disabled if used. |
 | `RAM_DIGITS` | `3` | Number of zero-padded digits for RAM (3 or 4), if platform supports `1024 KB` of detectable memory. |
 | `RAM_TEST_LONG` | `1` | Use normal long RAM test on cold boot. Will speed up cold boot if disabled (recommended only for emulators). |
 | `RAM_TEST_NONE` | `0` | Don't test or clear RAM at all on boot/reboot. Use for development/testing purposes only. |
@@ -137,9 +138,9 @@ These run your system way out of spec. You have been warned.
 | `POST_FD_COUNT` | `1` | show floppy drive count on POST |
 | `POST_GLADOS` | `0` | say "Starting GLaDOS..." on boot |
 | `POST_HD_COUNT` | `1` | show hard drive count and params on POST |
-| `POST_HD_PARMS` | `1` | show hard drive parameters on POST |
+
 | `POST_THEME` | `1` | color theme for POST screen (see below) |
-| `POST_VID_HGC` | `0` | show/detect MDA vs HGC (Herc) on POST |
+| `POST_VID_HGC` | `0` | `1`=If a Hercules adapter is detected, display "`HGC`" (can slow down POST if standard MDA is installed)<br>`0`=Display "`MDA`" for MDA or Herc|
 | `POST_VIDEO_TYPE` | `1` | show the video adapter type on POST |
 | `POST_WARM_COLD` | `1` | show boot WARM or COLD |
 

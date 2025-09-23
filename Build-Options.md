@@ -1,13 +1,11 @@
-NOTE: THIS IS A WORK-IN-PROGRESS
-
-Below are the configurable options to build GLaBIOS for different systems
+Below are the configurable options to build GLaBIOS for different systems.
 
 ### Target Architecture Preset
 
 Set `ARCH_TYPE` to the defined preset type below inline in code or at assemble type using MASM option `/DARCH_TYPE='X'` (for `ARCH_5160`).
 
 | `ARCH_TYPE` | Architecture | Description |
-| :--- | :----- | :----- |
+| :--- | :---------- | :----- |
 | `ARCH_5150` | PC 5150 |
 | `ARCH_5160` | PC 5160 | recommended for non-Turbo |
 | `ARCH_TURBO` | Standard Turbo |
@@ -21,7 +19,7 @@ Set `ARCH_TYPE` to the defined preset type below inline in code or at assemble t
 
 These are based on one of the above types but slightly vary in configuration
 
-| `ARCH_SUB_TYPE` | Sub-Architecture | Sub-type of |
+| `ARCH_SUB_TYPE` | Architecture | Sub-type of |
 | :--- | :----- | :----- |
 | `ARCH_5160v2` | PC 5160v2/v3 | `ARCH_5160` |
 | `ARCH_M88` | micro_8088/NuXT | `ARCH_FE2010` |
@@ -36,7 +34,7 @@ These are based on one of the above types but slightly vary in configuration
 Set `CPU_TYPE` to enable compatible instructions to use during build time.  Selecting V20 enables the use of instructions that are specific to only the NEC V-series CPU.  If unsure, it is recommended to use `CPU_8088`.
 
 | `CPU_TYPE` | Architecture | Description |
-| :--- | :----- | :----- |
+| :--- | :---------- | :----- |
 | `CPU_8088` | Intel x86 | All Intel CPUs (8088, 8086, 80x86, NEC) |
 | `CPU_V20` | NEC V-series | NEC V20, V30, V40 only |
 
@@ -87,6 +85,8 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 | `POST_HD_CHECK` | `1` | Enable POST hard drive drive count, size and geometry.<br>May be disabled if additional code space is required. |
 | `POST_OPT_ROM` | `1` | Show detected option ROM address and size.<br>May be disabled if additional code space is required. |
 | `RAM_PARITY` | `1` | Enable RAM parity checking. |
+| `RANDOM_TAGLINE` | `1` | Show a randomized pithy tagline. |
+| `UNITS_IEC` | `0` | Display units as `0`=period-correct "KB" or `1`=modern IEC "KiB" |
 
 ### Advanced options
 
@@ -116,6 +116,7 @@ Advanced Options (may void your warranty)
 | `RAM_TEST_NONE` | `0` | Don't test or clear RAM at all on boot/reboot. Use for development/testing purposes only. |
 | `ROM_SCAN_ALIGN` | `1` | `1`=Option ROM scan always aligns to 2K boundaries (correct behavior), `0`=scan every 2K boundary after previously detected ROM size - if ROM has a non-2K size this can cause subsequent ROMs to be undetectable (incorrect behavior found in many clones) |
 | `SW1_FLP` | `4` | Default max number of floppy drives (if not set by SW1) |
+| `WARM_ENABLE` | `1` | `1`=enable WARM boot or `0`=always COLD boot |
 
 ### Hardware Hacks
 
@@ -141,6 +142,3 @@ These run your system way out of spec. You have been warned.
 | `POST_VID_HGC` | `0` | show/detect MDA vs HGC (Herc) on POST |
 | `POST_VIDEO_TYPE` | `1` | show the video adapter type on POST |
 | `POST_WARM_COLD` | `1` | show boot WARM or COLD |
-| `RANDOM_TAGLINE` | `1` | randomize pithy tagline |
-| `UNITS_IEC` | `0` | 0=period-correct "KB" or 1=modern IEC "KiB" |
-| `WARM_ENABLE` | `1` | 1=enable WARM boot or 0=always COLD boot |

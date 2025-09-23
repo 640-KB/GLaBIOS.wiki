@@ -49,3 +49,23 @@ Some motherboards boot in Normal mode by default and the BIOS may or may not swi
 | `TURBO_NONE` | standard 4.77 MHz |
 | `TURBO_STD` | standard PPI 61h (1=turbo, 0=normal) |
 | `TURBO_REV` | reversed PPI 61h (1=normal, 0=turbo) |
+
+### POST Screen
+
+| Option | Default | Description |
+| :------ | :--: | :------- |
+| `POST_THEME` | `1` | color theme for POST screen (see below) |
+| `POST_CLS` | `0` | clear screen after POST |
+| `POST_GLADOS` | `0` | say "Starting GLaDOS..." on boot |
+| `POST_CONFIG` | `1` | show CPU, FPU and ports on POST |
+| `POST_FD_COUNT` | `1` | show floppy drive count on POST |
+| `POST_HD_COUNT` | `1` | show hard drive count and params on POST |
+| `POST_HD_PARMS` | `1` | show hard drive parameters on POST |
+| `POST_OPT_ROM` | `1` | show option ROM address and loading info |
+| `POST_VIDEO_TYPE` | `1` | show the video adapter type on POST |
+| `POST_WARM_COLD` | `1` | show boot WARM or COLD |
+| `POST_BANNER` | `1` | show banner and version |
+| `WARM_ENABLE` | `1` | 1=enable WARM boot or 0=always COLD boot |
+| `RANDOM_TAGLINE` | `1` | randomize pithy tagline |
+| `UNITS_IEC` | `0` | 0=period-correct "KB" or 1=modern IEC "KiB" |
+| `POST_VID_HGC` | `0` | show/detect MDA vs HGC (Herc) on POST |

@@ -44,7 +44,7 @@ Some motherboards boot in Normal mode by default and the BIOS may or may not swi
 
 | `TURBO_TYPE` | Description |
 | :--- | :----- |
-| `TURBO_NONE` | Standard single clock speed PC, XT or clone |
+| `TURBO_NONE` | Fixed clock speed PC, XT or clone |
 | `TURBO_STD` | PPI `61h` bit 2 (`1`=turbo, `0`=normal) |
 | `TURBO_REV` | PPI `61h` bit 2 (`1`=normal, `0`=turbo) |
 

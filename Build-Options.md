@@ -86,7 +86,6 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 | `POST_ERR_WAIT` | `1` | Wait for Any Key press to continue if there is a POST error |
 | `POST_HD_CHECK` | `1` | Enable POST HD drive count and size |
 | `RAM_PARITY` | `1` | Enable RAM parity checking |
-| `SW1_FLP` | `MASK FLP` | Default max number of floppy drives |
 
 ### Advanced options
 
@@ -95,26 +94,27 @@ Advanced Options (may void your warranty)
 | Option | Default | Description |
 |------------------| :--: | :------- |
 | `BASIC_ROM` | `1` | BASIC ROM support at `0F600h` |
-| `DRAM_REFRESH` | `18` | DRAM refresh divisor 1.193 MHz/18 = 66,287.87 Hz |
-| `EXP_UNIT` | `0` | Init 5161 I/O Expansion Unit |
-| `FD_AUTO_DETECT` | `0` | Auto-detect number of floppy drives |
-| `FDC_ERR_SEC_CT` | `0` | On error, 0=always return 0 sectors |
-| `FDC_HLT_WAIT` | `1` | Halt CPU during FD access |
+| `DRAM_REFRESH` | `18` | DRAM refresh divisor use standard PC timing of 1.193 MHz/**18** = 66,287.87 Hz (see [`UNSAFE_REFRESH`](#hardware-hacks) ) |
+| `EXP_UNIT` | `0` | Init 5161 I/O Expansion Unit ([may not be necessary](https://minuszerodegrees.net/5161/misc/5161_not_supported.htm)) |
+| `FD_AUTO_DETECT` | `0` | Auto-detect number of floppy drives on systems that do not have drive count switches, such as FE2010 |
+| `FDC_ERR_SEC_CT` | `0` | On `INT 13h` read, write or verify operation errors:<br>`0`=always return 0 sectors even if some sectors have been successfully read (PC typical behavior)<br>`1`=return partial/successful sector count |
+| `FDC_HLT_WAIT` | `1` | Halt CPU (`HLT`) during FD I/O (this can cause odd failures with TD3300A due to unknown chipsets bugs) |
 | `FDC_ZERO_BDA` | `0` | clear FDC FIFO buffer between ops |
 | `FE_CONF_LOCK` | `1` | lock FE2010 config register after init |
-| `FEATURE_BYTES` | `1` | include build options in build binary |
-| `INIT_AT_KBC` | `0` | Init AT type KB controller |
-| `INIT_V40` | `0` | Init V40 config registers |
+| `FEATURE_BYTES` | `1` | Encodes flags for most configurable build options into ROM binary for future reference |
+| `INIT_AT_KBC` | `0` | Init AT type KB controller. This is only necessary for EMM Homebrew and other projects that use an 8042 keyboard controller instead of PPI. |
+| `INIT_V40` | `0` | Init V40 config registers (only enable if V40 is installed) |
 | `INT_19_BOOT_HD` | `0` | Try IPL to floppy then hard drive (`80h`) |
-| `KB_BUF_BDA` | `0` | 1=use BDA KB buffer ptrs (`40:80-83`) |
-| `KB_FILTER_SC` | `0` | Filter KB make/break code >= `70h` |
-| `KB_HLT_WAIT` | `1` | Halt CPU during KB wait |
-| `MBR_CHECK` | `0` | Verify magic number of DOS MBR at boot |
-| `MUSHROOM_HACK` | `0` | workaround delay if PIT is stopped |
-| `RAM_DIGITS` | `3` | Number of zero-padded digits for RAM (3 or 4) |
-| `RAM_TEST_LONG` | `1` | Long RAM test on cold boot |
-| `RAM_TEST_NONE` | `0` | Don't test or clear RAM at all |
-| `ROM_SCAN_ALIGN` | `1` | option ROM scan aligns to 2K boundaries |
+| `KB_BUF_BDA` | `0` | `1`=use start/end keyboard buffer pointers in BDA (`40:80-83`) (additional code bytes)<br>`0`=use standard fixed offsets (possible though unlikely compatibility issues) |
+| `KB_FILTER_SC` | `0` | Filter KB make/break code >= `70h` for non-standard keyboards that send incompatible key scan codes (ex: Book8088) |
+| `KB_HLT_WAIT` | `1` | Halt (`HLT`) CPU during KB `INT 16h` wait for input (see `FDC_HLT_WAIT`) |
+| `MBR_CHECK` | `0` | Verify magic number of DOS MBR on floppy disk at boot. Enabling can prevent booting disks with no standard MBR ID (`AA55H`) such as DOS 1.0. |
+| `MUSHROOM_HACK` | `0` | If the user PIT timer is stopped by uncommon software (ex `MUSHROOM.COM`), enable a workaround that does not require PIT for I/O delays (such as floppy drive operations) |
+| `RAM_DIGITS` | `3` | Number of zero-padded digits for RAM (3 or 4), if platform supports `1024 KB` of detectable memory. |
+| `RAM_TEST_LONG` | `1` | Use normal long RAM test on cold boot. Will speed up cold boot if disabled (recommended only for emulators). |
+| `RAM_TEST_NONE` | `0` | Don't test or clear RAM at all on boot/reboot. Use for development/testing purposes only. |
+| `ROM_SCAN_ALIGN` | `1` | `1`=Option ROM scan always aligns to 2K boundaries (correct behavior), `0`=scan every 2K boundary after previously detected ROM size - if ROM has a non-2K size this can cause subsequent ROMs to be undetectable (incorrect behavior found in many clones) |
+| `SW1_FLP` | `4` | Default max number of floppy drives (if not set by SW1) |
 
 ### Hardware Hacks
 

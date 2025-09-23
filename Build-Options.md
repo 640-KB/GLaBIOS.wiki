@@ -1,42 +1,45 @@
 Below are the configurable options to build GLaBIOS for different systems that may be edited in [`GLABIOS.ASM`](https://github.com/640-KB/GLaBIOS/blob/main/src/GLABIOS.ASM).
 
-### Target Architecture Preset
-
-Set `ARCH_TYPE` to the defined preset type below inline in code or at assemble type using MASM option `/DARCH_TYPE='X'` (for `ARCH_5160`).
-
-| `ARCH_TYPE` | Architecture | Description |
-| :--- | :---------- | :----- |
-| `ARCH_5150` | PC 5150 |
-| `ARCH_5160` | PC 5160 | recommended for non-Turbo |
-| `ARCH_TURBO` | Standard Turbo |
-| `ARCH_TD3300` | TD3300A | ST-xx/UNIQUE/Auva |
-| `ARCH_FE2010` | Faraday FE2010A ||
-| `ARCH_UM82` | UMC UM82C088 / ALi M1101 ||
-| `ARCH_EHB` | EMM Computers/Homebrew 8088 ||
-| `ARCH_EMU` | 86Box/Emulators | not for real hardware |
-| `ARCH_BOOK88` | Book 8088 ||
-### Architecture Sub-Types
-
-These are based on one of the above types but slightly vary in configuration
-
-| `ARCH_SUB_TYPE` | Architecture | Sub-type of | Description |
-| :--- | :----- | :----- | :----- |
-| `ARCH_5160v2` | PC 5160v2/v3 | `ARCH_5160` | Reserved (unused) |
-| `ARCH_M88` | micro_8088/NuXT | `ARCH_FE2010` ||
-| `ARCH_NEST` | Juko Nest N3 | `ARCH_TD3300` | 8086/V30 |
-| `ARCH_VEN888` | Vendex 888-XT | `ARCH_TURBO` | Custom Turbo speed register |
-| `ARCH_MARTY` | MartyPC Emulator | `ARCH_TURBO` ||
-| `ARCH_VIRTUALXT` | VirtualXT Emulator | `ARCH_TURBO` ||
-| `ARCH_MIST` | PCXT_MiSTer | `ARCH_EMU` | Experimental |
+**Important build note:** Not all options may be enabled simultaneously due to limited 8K of ROM storage. If experimenting with options, it's strongly recommended to build using MASM 5.x as it will produce an error if code space is exceeded. See [How to Build](https://github.com/640-KB/GLaBIOS/wiki/How-to-build).
 
 ### CPU Type
 
 Set `CPU_TYPE` to enable compatible instructions to use during build time.  Selecting V20 enables the use of instructions that are specific to only the NEC V-series CPU.  If unsure, it is recommended to use `CPU_8088`.
 
-| `CPU_TYPE` | Architecture | Description |
-| :--- | :---------- | :----- |
-| `CPU_8088` | Intel x86 | All Intel CPUs (8088, 8086, 80x86, NEC) |
-| `CPU_V20` | NEC V-series | NEC V20, V30, V40 only |
+| `CPU_TYPE` | Code | Architecture | Description |
+| :--- | :-: | :---------- | :----- |
+| `CPU_8088` | `8` | Intel x86 | All Intel CPUs (8088, 8086, 80x86, NEC) |
+| `CPU_V20` | `V`| NEC V-series | NEC V20, V30, V40 only |
+
+### Target Architecture Preset
+
+Set `ARCH_TYPE` to the defined preset type below inline in code or at assemble type using MASM option `/DARCH_TYPE='X'` (for `ARCH_5160`).
+
+| `ARCH_TYPE` | Code | Architecture | Description |
+| :--- | :-: | :---------- | :----- |
+| `ARCH_5150` | `P` | PC 5150 | Supports 5150 SW1/SW2 and Cassette interface |
+| `ARCH_5160` | `X` | PC 5160 | Standard XT, or non-Turbo clones |
+| `ARCH_TURBO` | `T` | Standard Turbo | Typically discrete components, uses PPI for software turbo control |
+| `ARCH_TD3300` | `S` | TD3300A | ST-12, UNIQUE, Auva |
+| `ARCH_FE2010` | `F` | Faraday FE2010A ||
+| `ARCH_UM82` | `U` | UMC UM82C088, ALi M1101 ||
+| `ARCH_EMU` | `E` | 86Box/Emulators | not for real hardware |
+| `ARCH_EHB` | `H` | [EMM Homebrew 8088](https://www.homebrew8088.com) ||
+| `ARCH_BOOK88` | `B` | Book 8088 ||
+
+### Architecture Sub-Types
+
+These are based on one of the above types but slightly vary in configuration.
+
+| `ARCH_SUB_TYPE` | Code | Architecture | Sub-type of | Description |
+| :--- | :-: | :----- | :----- | :----- |
+| `ARCH_5160v2` | `Y` | PC 5160v2/v3 | `ARCH_5160` | Reserved (unused) |
+| `ARCH_M88` | `M` |  micro_8088/NuXT | `ARCH_FE2010` ||
+| `ARCH_NEST` | `N` |  Juko Nest N3 | `ARCH_TD3300` | 8086/V30 |
+| `ARCH_VEN888` | `V` |  Vendex 888-XT | `ARCH_TURBO` | Custom Turbo speed register |
+| `ARCH_MARTY` | `C` |  MartyPC Emulator | `ARCH_TURBO` ||
+| `ARCH_VIRTUALXT` | `J` |  VirtualXT Emulator | `ARCH_TURBO` ||
+| `ARCH_MIST` | `I` |  PCXT_MiSTer | `ARCH_EMU` | Experimental |
 
 ### Turbo Type
 
@@ -50,7 +53,7 @@ Some motherboards boot in Normal mode by default and the BIOS may or may not swi
 
 ### POST System Tests
 
-Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
+Enable/Disable POST tests
 
 | Option | Default | Description |
 |------------------| :--: | :------- |

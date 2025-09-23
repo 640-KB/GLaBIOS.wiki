@@ -1,5 +1,7 @@
 GLaBIOS can be built using MASM 5, MASM 6.1 or TASM.
 
+See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for descriptions of all available configuration options.
+
 ### Build Process:
 
 #### MASM 5.x:

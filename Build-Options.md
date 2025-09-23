@@ -102,7 +102,7 @@ These options may be used by emulator developers or for specific hardware use ca
 | `EXP_UNIT` | `0` | Init 5161 I/O Expansion Unit ([may not be necessary](https://minuszerodegrees.net/5161/misc/5161_not_supported.htm)) |
 | `FD_AUTO_DETECT` | `0` | Auto-detect number of floppy drives on systems that do not have drive count switches, such as FE2010 |
 | `FDC_ERR_SEC_CT` | `0` | On `INT 13h` read, write or verify operation errors:<br>`0`=always return 0 sectors even if some sectors have been successfully read (PC typical behavior)<br>`1`=return partial/successful sector count |
-| `FDC_HLT_WAIT` | `1` | Halt CPU (`HLT`) during FD I/O (this can cause odd failures with TD3300A due to unknown chipsets bugs) |
+| `FDC_HLT_WAIT` | `1` | Halt CPU (`HLT`) during FD I/O (this can cause issues on TD3300A due to unknown chipsets bugs) |
 | `FDC_ZERO_BDA` | `0` | Clear FDC FIFO buffer between operations. This is not normally necessary and can cause issues with software/BIOSes that use this memory (Seagate MFM BIOS). |
 | `FE_CONF_LOCK` | `1` | Lock FE2010 config register after init. |
 | `FEATURE_BYTES` | `1` | Encodes flags for most configurable build options into ROM binary for future reference. |

@@ -142,3 +142,18 @@ These run your system way out of spec. You have been warned.
 | `POST_VID_HGC` | `0` | show/detect MDA vs HGC (Herc) on POST |
 | `POST_VIDEO_TYPE` | `1` | show the video adapter type on POST |
 | `POST_WARM_COLD` | `1` | show boot WARM or COLD |
+
+### POST Screen Themes
+
+The POST screen colors may be customized in the "Theme My POST Test" section in `GLABIOS.ASM`.  
+
+#### `POST_THEME` 1 (Default):
+
+| Option | Default | Description |
+| :---------- | ---- | :------- |
+| `POST_CLR_TXT` | `CYAN` (`11`) | Primary text color |
+| `POST_CLR_VAL1` | `GREEN` (`10`) | Highlighted option |
+| `POST_CLR_VAL2` | `YELLOW` (`14`) | Highlighted option alternate |
+| `POST_CLR_COLS` | `BLUE` (`9`) | COLD color |
+| `POST_CLR_WARM` | `DARKRED` (`4`) | WARM color |
+| `POST_CLR_GB` | `GRAY` (`7`) | BIOS name in bootup screen |

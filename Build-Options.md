@@ -99,9 +99,9 @@ Advanced Options (may void your warranty)
 | `FD_AUTO_DETECT` | `0` | Auto-detect number of floppy drives on systems that do not have drive count switches, such as FE2010 |
 | `FDC_ERR_SEC_CT` | `0` | On `INT 13h` read, write or verify operation errors:<br>`0`=always return 0 sectors even if some sectors have been successfully read (PC typical behavior)<br>`1`=return partial/successful sector count |
 | `FDC_HLT_WAIT` | `1` | Halt CPU (`HLT`) during FD I/O (this can cause odd failures with TD3300A due to unknown chipsets bugs) |
-| `FDC_ZERO_BDA` | `0` | clear FDC FIFO buffer between ops |
-| `FE_CONF_LOCK` | `1` | lock FE2010 config register after init |
-| `FEATURE_BYTES` | `1` | Encodes flags for most configurable build options into ROM binary for future reference |
+| `FDC_ZERO_BDA` | `0` | Clear FDC FIFO buffer between operations. This is not normally necessary and can cause issues with software/BIOSes that use this memory (Seagate MFM BIOS). |
+| `FE_CONF_LOCK` | `1` | Lock FE2010 config register after init. |
+| `FEATURE_BYTES` | `1` | Encodes flags for most configurable build options into ROM binary for future reference. |
 | `INIT_AT_KBC` | `0` | Init AT type KB controller. This is only necessary for EMM Homebrew and other projects that use an 8042 keyboard controller instead of PPI. |
 | `INIT_V40` | `0` | Init V40 config registers (only enable if V40 is installed) |
 | `INT_19_BOOT_HD` | `0` | Try IPL to floppy then hard drive (`80h`) |

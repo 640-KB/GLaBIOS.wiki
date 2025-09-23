@@ -20,10 +20,10 @@ Set `ARCH_TYPE` to the defined preset type below inline in code or at assemble t
 | `ARCH_5150` | `P` | PC 5150 | Supports 5150 SW1/SW2 and Cassette interface |
 | `ARCH_5160` | `X` | PC 5160 | Standard XT, or non-Turbo clones |
 | `ARCH_TURBO` | `T` | Standard Turbo | Typically discrete components, uses PPI for software turbo control |
-| `ARCH_TD3300` | `S` | TD3300A | ST-12, UNIQUE, Auva |
+| `ARCH_TD3300` | `S` | TD3300A | Juko ST-12, UNIQUE, Auva |
 | `ARCH_FE2010` | `F` | Faraday FE2010A ||
 | `ARCH_UM82` | `U` | UMC UM82C088, ALi M1101 ||
-| `ARCH_EMU` | `E` | 86Box/Emulators | not for real hardware |
+| `ARCH_EMU` | `E` | 86Box/Emulators | Removes I/O wait times and hardware checks for additional speed. Not for real hardware. |
 | `ARCH_EHB` | `H` | [EMM Homebrew 8088](https://www.homebrew8088.com) ||
 | `ARCH_BOOK88` | `B` | Book 8088 ||
 

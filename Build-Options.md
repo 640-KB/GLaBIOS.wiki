@@ -53,7 +53,7 @@ Some motherboards boot in Normal mode by default and the BIOS may or may not swi
 ### POST Screen
 
 | Option | Default | Description |
-| :------ | :--: | :------- |
+| :------------------ | :--: | :------- |
 | `POST_THEME` | `1` | color theme for POST screen (see below) |
 | `POST_CLS` | `0` | clear screen after POST |
 | `POST_GLADOS` | `0` | say "Starting GLaDOS..." on boot |
@@ -69,3 +69,65 @@ Some motherboards boot in Normal mode by default and the BIOS may or may not swi
 | `RANDOM_TAGLINE` | `1` | randomize pithy tagline |
 | `UNITS_IEC` | `0` | 0=period-correct "KB" or 1=modern IEC "KiB" |
 | `POST_VID_HGC` | `0` | show/detect MDA vs HGC (Herc) on POST |
+
+### POST System Tests
+
+Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
+
+| Option | Default | Description |
+| :------------------  | :--: | :------- |
+| `POST_TEST_INST` | `0` | POST CPU Instruction/Flag Test |
+| `POST_TEST_DMA` | `1` | POST DMA Register Test |
+| `POST_TEST_DMA_TC0` | `1` | POST DMA Terminal Count Test |
+| `POST_TEST_PIT_1` | `1` | POST Timer Channel 1 Test |
+| `POST_TEST_PIC_REG` | `1` | POST PIC Register Test |
+| `POST_TEST_PIC_INT` | `1` | POST PIC Interrupt Test |
+| `POST_TEST_CHK_ROM` | `1` | POST Checksum ROM |
+| `POST_TEST_FD` | `1` | POST Floppy Drive Test |
+| `POST_TEST_SEEK` | `1` | POST Seek Floppy Drives |
+| `POST_TEST_KB` | `1` | POST Keyboard Test (PKI) |
+| `POST_TEST_KEY` | `1` | POST Key Test (PKEY) |
+
+### Advanced options
+
+Advanced Options (may void your warranty)
+
+| Option | Default | Description |
+| :------------------  | :--: | :------- |
+| `BASIC_ROM` | `1` | BASIC ROM support at 0F600h |
+| `DRAM_REFRESH` | `18` | DRAM refresh divisor 1.193 MHz/18 = 66,287.87 Hz |
+| `EXP_UNIT` | `0` | Init 5161 I/O Expansion Unit |
+| `FD_AUTO_DETECT` | `0` | Auto-detect number of floppy drives |
+| `FDC_ADV_SEEK` | `1` | Advanced floppy seeking performance |
+| `FDC_ENABLE` | `1` | Enable INT 13h floppy support |
+| `FDC_ERR_SEC_CT` | `0` | On error, 0=always return 0 sectors |
+| `FDC_HLT_WAIT` | `1` | Halt CPU during FD access |
+| `FDC_IPL_SW` | `0` | Use IPL switch to enable/disable floppy |
+| `FDC_ZERO_BDA` | `0` | clear FDC FIFO buffer between ops |
+| `FE_CONF_LOCK` | `1` | lock FE2010 config register after init |
+| `FEATURE_BYTES` | `1` | include build options in build binary |
+| `INIT_AT_KBC` | `0` | Init AT type KB controller |
+| `INIT_V40` | `0` | Init V40 config registers |
+| `INT_19_BOOT_HD` | `0` | Try IPL to floppy then hard drive (80h) |
+| `KB_BUF_BDA` | `0` | 1=use BDA KB buffer ptrs (40:80-83) |
+| `KB_FILTER_SC` | `0` | Filter KB make/break code >= 70h |
+| `KB_HLT_WAIT` | `1` | Halt CPU during KB wait |
+| `LIGHT_PEN` | `1` | INT 10h,4 light pen support |
+| `MAX_RAM_AUTO` | `0` | Auto-detect MAX_RAM from video DIP switches |
+| `MBR_CHECK` | `0` | Verify magic number of DOS MBR at boot |
+| `MDA_ATTR` | `1` | Display MDA character attributes 2=all, 1=intensity only, 0=filter all |
+| `MUSHROOM_HACK` | `0` | workaround delay if PIT is stopped |
+| `MUTE_TANDY` | `0` | mute buzzing on Tandy 3 Voice |
+| `OEM_FONT` | `0` | 1=use OEM style font, 0=clone style |
+| `OEM_KB_EXT` | `1` | allow EAh reset byte on ext. keyboard |
+| `OPT_ROM_END` | `0FE00H` | Option ROM scan ending address (must be xx00) |
+| `POST_CARD` | `0` | enable POST codes on port 80H |
+| `POST_ERR_WAIT` | `1` | Wait for Any Key press to continue if there is a POST error |
+| `POST_HD_CHECK` | `1` | Enable POST HD drive count and size |
+| `RAM_DIGITS` | `3` | Number of zero-padded digits for RAM (3 or 4) |
+| `RAM_PARITY` | `1` | Enable RAM parity checking |
+| `RAM_TEST_LONG` | `1` | Long RAM test on cold boot |
+| `RAM_TEST_NONE` | `0` | Don't test or clear RAM at all |
+| `ROM_SCAN_ALIGN` | `1` | option ROM scan aligns to 2K boundaries |
+| `SW1_FLP` | `MASK FLP` | Default max number of floppy drives |
+

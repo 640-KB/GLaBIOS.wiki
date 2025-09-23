@@ -1,4 +1,4 @@
-Below are the configurable options to build GLaBIOS for different systems.
+Below are the configurable options to build GLaBIOS for different systems that may be edited in [`GLABIOS.ASM`](https://github.com/640-KB/GLaBIOS/blob/main/src/GLABIOS.ASM).
 
 ### Target Architecture Preset
 
@@ -44,9 +44,9 @@ Some motherboards boot in Normal mode by default and the BIOS may or may not swi
 
 | `TURBO_TYPE` | Description |
 | :--- | :----- |
-| `TURBO_NONE` | standard 4.77 MHz |
-| `TURBO_STD` | standard PPI `61h` (`1`=turbo, `0`=normal) |
-| `TURBO_REV` | reversed PPI `61h` (`1`=normal, `0`=turbo) |
+| `TURBO_NONE` | Standard single clock speed PC, XT or clone |
+| `TURBO_STD` | PPI `61h` bit 2 (`1`=turbo, `0`=normal) |
+| `TURBO_REV` | PPI `61h` bit 2 (`1`=normal, `0`=turbo) |
 
 ### POST System Tests
 

@@ -75,7 +75,7 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 | `FDC_ADV_SEEK` | `1` | Cache drive head position in memory to reduce FDC I/O for sequential reads on same track. Can significantly improve read performance. |
 | `FDC_ENABLE` | `1` | `1`=Enable standard INT 13h floppy support<br>`0`=disable floppy support completely (use only if no floppy controller installed) |
 | `FDC_IPL_SW` | `0` | Use IPL switch (SW1-1) to indicate no floppy controller/drives are installed. This is the behavior as [5150](https://www.minuszerodegrees.net/5150/misc/5150_motherboard_switch_settings.htm) and some later high-density FDC BIOSes. |
-| `LIGHT_PEN` | `1` | `INT 10h,4` CGA/MDA light pen support. Can be disabled if additional code space is required. |
+| `LIGHT_PEN` | `1` | `INT 10h,4` CGA/MDA light pen support.<br>May be disabled if additional code space is required. |
 | `MAX_RAM_AUTO` | `0` | Set maximum detectable low memory based on video DIP switches: EGA/VGA = 640K, MDA = 736K, CGA = 704K | 
 | `MDA_ATTR` | `1` | Filter MDA character attributes to improve visibility of MDA adapters or monitors with non-standard attributes or low contrast<br> `2`=allow all, `1`=intensity only, `0`=filter all |
 | `MUTE_TANDY` | `0` | On boot, mute power-on noise on Tandy 3 Voice or SN76489AN |
@@ -84,7 +84,8 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 | `OPT_ROM_END` | `0FE00H` | Option ROM scan end segment. Default scan all segments between `C800`-`FD80` for option ROMs. |
 | `POST_CARD` | `0` | Enable POST codes on port `80H`, corresponding to [POST error beeps](https://github.com/640-KB/GLaBIOS/wiki/POST-Error-Messages) |
 | `POST_ERR_WAIT` | `1` | `1`=Wait for Any Key press to continue if there is a POST error<br>`0`=Only display error and continue booting |
-| `POST_HD_CHECK` | `1` | Enable POST hard drive drive count, size and geometry. |
+| `POST_HD_CHECK` | `1` | Enable POST hard drive drive count, size and geometry.<br>May be disabled if additional code space is required. |
+| `POST_OPT_ROM` | `1` | Show detected option ROM address and size.<br>May be disabled if additional code space is required. |
 | `RAM_PARITY` | `1` | Enable RAM parity checking. |
 
 ### Advanced options
@@ -136,7 +137,6 @@ These run your system way out of spec. You have been warned.
 | `POST_GLADOS` | `0` | say "Starting GLaDOS..." on boot |
 | `POST_HD_COUNT` | `1` | show hard drive count and params on POST |
 | `POST_HD_PARMS` | `1` | show hard drive parameters on POST |
-| `POST_OPT_ROM` | `1` | show option ROM address and loading info |
 | `POST_THEME` | `1` | color theme for POST screen (see below) |
 | `POST_VID_HGC` | `0` | show/detect MDA vs HGC (Herc) on POST |
 | `POST_VIDEO_TYPE` | `1` | show the video adapter type on POST |

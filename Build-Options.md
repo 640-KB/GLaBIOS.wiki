@@ -131,3 +131,11 @@ Advanced Options (may void your warranty)
 | `ROM_SCAN_ALIGN` | `1` | option ROM scan aligns to 2K boundaries |
 | `SW1_FLP` | `MASK FLP` | Default max number of floppy drives |
 
+### Hardware Hacks
+
+These run your system way out of spec. You have been warned.
+
+| Option | Default | Description |
+| :------------------  | :--: | :------- |
+| `UNSAFE_FLOPPY` | `0` | Reduce floppy drive head settling time for possibly faster seek access and burst transfer reads. |
+| `UNSAFE_REFRESH` | `0` | Use unsafe DRAM refresh timing |

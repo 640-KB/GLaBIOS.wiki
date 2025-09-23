@@ -114,7 +114,7 @@ These options may be used by emulator developers or for specific hardware use ca
 | `KB_HLT_WAIT` | `1` | Halt (`HLT`) CPU during KB `INT 16h` wait for input (see `FDC_HLT_WAIT`) |
 | `MBR_CHECK` | `0` | Verify magic number of DOS MBR on floppy disk at boot. Enabling can prevent booting disks with no standard MBR ID (`AA55H`) such as DOS 1.0. |
 | `MUSHROOM_HACK` | `0` | If the user PIT timer is stopped by uncommon software (ex `MUSHROOM.COM`), enable a workaround that does not require PIT for I/O delays (such as floppy drive operations) |
-| `POST_HD_CHECK` | `1` | Probe POST HD drive geometry and size. Some older WD controller ROMs (version 62-000043-0xx) have bugs causing INT 13h function to fail during POST so this option should be disabled if used. |
+| `POST_HD_CHECK` | `1` | Probe POST HD drive geometry and size. See [issues with older hard drive controller ROMs](https://github.com/640-KB/GLaBIOS/wiki/Hardware-Known-Issues#western-digital-xt-hard-drive-controllers). |
 | `RAM_DIGITS` | `3` | Number of zero-padded digits for RAM (3 or 4), if platform supports `1024 KB` of detectable memory. |
 | `RAM_TEST_LONG` | `1` | Use normal long RAM test on cold boot. Will speed up cold boot if disabled (recommended only for emulators). |
 | `RAM_TEST_NONE` | `0` | Don't test or clear RAM at all on boot/reboot. Use for development/testing purposes only. |

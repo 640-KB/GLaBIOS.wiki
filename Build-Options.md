@@ -50,26 +50,6 @@ Some motherboards boot in Normal mode by default and the BIOS may or may not swi
 | `TURBO_STD` | standard PPI 61h (1=turbo, 0=normal) |
 | `TURBO_REV` | reversed PPI 61h (1=normal, 0=turbo) |
 
-### POST Screen
-
-| Option | Default | Description |
-| :------------------ | :--: | :------- |
-| `POST_THEME` | `1` | color theme for POST screen (see below) |
-| `POST_CLS` | `0` | clear screen after POST |
-| `POST_GLADOS` | `0` | say "Starting GLaDOS..." on boot |
-| `POST_CONFIG` | `1` | show CPU, FPU and ports on POST |
-| `POST_FD_COUNT` | `1` | show floppy drive count on POST |
-| `POST_HD_COUNT` | `1` | show hard drive count and params on POST |
-| `POST_HD_PARMS` | `1` | show hard drive parameters on POST |
-| `POST_OPT_ROM` | `1` | show option ROM address and loading info |
-| `POST_VIDEO_TYPE` | `1` | show the video adapter type on POST |
-| `POST_WARM_COLD` | `1` | show boot WARM or COLD |
-| `POST_BANNER` | `1` | show banner and version |
-| `WARM_ENABLE` | `1` | 1=enable WARM boot or 0=always COLD boot |
-| `RANDOM_TAGLINE` | `1` | randomize pithy tagline |
-| `UNITS_IEC` | `0` | 0=period-correct "KB" or 1=modern IEC "KiB" |
-| `POST_VID_HGC` | `0` | show/detect MDA vs HGC (Herc) on POST |
-
 ### POST System Tests
 
 Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
@@ -88,6 +68,26 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 | `POST_TEST_KB` | `1` | POST Keyboard Test (PKI) |
 | `POST_TEST_KEY` | `1` | POST Key Test (PKEY) |
 
+### Features and Options
+
+| Option | Default | Description |
+| :------------------  | :--: | :------- |
+| `FDC_ADV_SEEK` | `1` | Advanced floppy seeking performance |
+| `FDC_ENABLE` | `1` | Enable INT 13h floppy support |
+| `FDC_IPL_SW` | `0` | Use IPL switch to enable/disable floppy |
+| `LIGHT_PEN` | `1` | INT 10h,4 light pen support |
+| `MAX_RAM_AUTO` | `0` | Auto-detect MAX_RAM from video DIP switches |
+| `MDA_ATTR` | `1` | Display MDA character attributes 2=all, 1=intensity only, 0=filter all |
+| `MUTE_TANDY` | `0` | mute buzzing on Tandy 3 Voice |
+| `OEM_FONT` | `0` | 1=use OEM style font, 0=clone style |
+| `OEM_KB_EXT` | `1` | allow EAh reset byte on ext. keyboard |
+| `OPT_ROM_END` | `0FE00H` | Option ROM scan ending address (must be xx00) |
+| `POST_CARD` | `0` | enable POST codes on port 80H |
+| `POST_ERR_WAIT` | `1` | Wait for Any Key press to continue if there is a POST error |
+| `POST_HD_CHECK` | `1` | Enable POST HD drive count and size |
+| `RAM_PARITY` | `1` | Enable RAM parity checking |
+| `SW1_FLP` | `MASK FLP` | Default max number of floppy drives |
+
 ### Advanced options
 
 Advanced Options (may void your warranty)
@@ -98,11 +98,8 @@ Advanced Options (may void your warranty)
 | `DRAM_REFRESH` | `18` | DRAM refresh divisor 1.193 MHz/18 = 66,287.87 Hz |
 | `EXP_UNIT` | `0` | Init 5161 I/O Expansion Unit |
 | `FD_AUTO_DETECT` | `0` | Auto-detect number of floppy drives |
-| `FDC_ADV_SEEK` | `1` | Advanced floppy seeking performance |
-| `FDC_ENABLE` | `1` | Enable INT 13h floppy support |
 | `FDC_ERR_SEC_CT` | `0` | On error, 0=always return 0 sectors |
 | `FDC_HLT_WAIT` | `1` | Halt CPU during FD access |
-| `FDC_IPL_SW` | `0` | Use IPL switch to enable/disable floppy |
 | `FDC_ZERO_BDA` | `0` | clear FDC FIFO buffer between ops |
 | `FE_CONF_LOCK` | `1` | lock FE2010 config register after init |
 | `FEATURE_BYTES` | `1` | include build options in build binary |
@@ -112,24 +109,12 @@ Advanced Options (may void your warranty)
 | `KB_BUF_BDA` | `0` | 1=use BDA KB buffer ptrs (40:80-83) |
 | `KB_FILTER_SC` | `0` | Filter KB make/break code >= 70h |
 | `KB_HLT_WAIT` | `1` | Halt CPU during KB wait |
-| `LIGHT_PEN` | `1` | INT 10h,4 light pen support |
-| `MAX_RAM_AUTO` | `0` | Auto-detect MAX_RAM from video DIP switches |
 | `MBR_CHECK` | `0` | Verify magic number of DOS MBR at boot |
-| `MDA_ATTR` | `1` | Display MDA character attributes 2=all, 1=intensity only, 0=filter all |
 | `MUSHROOM_HACK` | `0` | workaround delay if PIT is stopped |
-| `MUTE_TANDY` | `0` | mute buzzing on Tandy 3 Voice |
-| `OEM_FONT` | `0` | 1=use OEM style font, 0=clone style |
-| `OEM_KB_EXT` | `1` | allow EAh reset byte on ext. keyboard |
-| `OPT_ROM_END` | `0FE00H` | Option ROM scan ending address (must be xx00) |
-| `POST_CARD` | `0` | enable POST codes on port 80H |
-| `POST_ERR_WAIT` | `1` | Wait for Any Key press to continue if there is a POST error |
-| `POST_HD_CHECK` | `1` | Enable POST HD drive count and size |
 | `RAM_DIGITS` | `3` | Number of zero-padded digits for RAM (3 or 4) |
-| `RAM_PARITY` | `1` | Enable RAM parity checking |
 | `RAM_TEST_LONG` | `1` | Long RAM test on cold boot |
 | `RAM_TEST_NONE` | `0` | Don't test or clear RAM at all |
 | `ROM_SCAN_ALIGN` | `1` | option ROM scan aligns to 2K boundaries |
-| `SW1_FLP` | `MASK FLP` | Default max number of floppy drives |
 
 ### Hardware Hacks
 
@@ -139,3 +124,23 @@ These run your system way out of spec. You have been warned.
 | :------------------  | :--: | :------- |
 | `UNSAFE_FLOPPY` | `0` | Reduce floppy drive head settling time for possibly faster seek access and burst transfer reads. |
 | `UNSAFE_REFRESH` | `0` | Use unsafe DRAM refresh timing |
+
+### POST Screen
+
+| Option | Default | Description |
+| :------------------ | :--: | :------- |
+| `POST_BANNER` | `1` | show banner and version |
+| `POST_CLS` | `0` | clear screen after POST |
+| `POST_CONFIG` | `1` | show CPU, FPU and ports on POST |
+| `POST_FD_COUNT` | `1` | show floppy drive count on POST |
+| `POST_GLADOS` | `0` | say "Starting GLaDOS..." on boot |
+| `POST_HD_COUNT` | `1` | show hard drive count and params on POST |
+| `POST_HD_PARMS` | `1` | show hard drive parameters on POST |
+| `POST_OPT_ROM` | `1` | show option ROM address and loading info |
+| `POST_THEME` | `1` | color theme for POST screen (see below) |
+| `POST_VID_HGC` | `0` | show/detect MDA vs HGC (Herc) on POST |
+| `POST_VIDEO_TYPE` | `1` | show the video adapter type on POST |
+| `POST_WARM_COLD` | `1` | show boot WARM or COLD |
+| `RANDOM_TAGLINE` | `1` | randomize pithy tagline |
+| `UNITS_IEC` | `0` | 0=period-correct "KB" or 1=modern IEC "KiB" |
+| `WARM_ENABLE` | `1` | 1=enable WARM boot or 0=always COLD boot |

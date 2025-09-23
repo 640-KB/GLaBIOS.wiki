@@ -72,20 +72,20 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 
 | Option | Default | Description |
 |------------------| :--: | :------- |
-| `FDC_ADV_SEEK` | `1` | Advanced floppy seeking performance |
-| `FDC_ENABLE` | `1` | Enable INT 13h floppy support |
-| `FDC_IPL_SW` | `0` | Use IPL switch to enable/disable floppy |
-| `LIGHT_PEN` | `1` | INT 10h,4 light pen support |
-| `MAX_RAM_AUTO` | `0` | Auto-detect MAX_RAM from video DIP switches |
-| `MDA_ATTR` | `1` | Display MDA character attributes<br> `2`=all, `1`=intensity only, `0`=filter all |
-| `MUTE_TANDY` | `0` | mute buzzing on Tandy 3 Voice |
-| `OEM_FONT` | `0` | `1`=use OEM style font, `0`=clone style |
-| `OEM_KB_EXT` | `1` | allow EAh reset byte on ext. keyboard |
-| `OPT_ROM_END` | `0FE00H` | Option ROM scan ending address (must be aligned to 2K boundary) |
-| `POST_CARD` | `0` | enable POST codes on port `80H` |
-| `POST_ERR_WAIT` | `1` | Wait for Any Key press to continue if there is a POST error |
-| `POST_HD_CHECK` | `1` | Enable POST HD drive count and size |
-| `RAM_PARITY` | `1` | Enable RAM parity checking |
+| `FDC_ADV_SEEK` | `1` | Cache drive head position in memory to reduce FDC I/O for sequential reads on same track. Can significantly improve read performance. |
+| `FDC_ENABLE` | `1` | `1`=Enable standard INT 13h floppy support<br>`0`=disable floppy support completely (use only if no floppy controller installed) |
+| `FDC_IPL_SW` | `0` | Use IPL switch (SW1-1) to indicate no floppy controller/drives are installed. This is the behavior as [5150](https://www.minuszerodegrees.net/5150/misc/5150_motherboard_switch_settings.htm) and some later high-density FDC BIOSes. |
+| `LIGHT_PEN` | `1` | `INT 10h,4` CGA/MDA light pen support. Can be disabled if additional code space is required. |
+| `MAX_RAM_AUTO` | `0` | Set maximum detectable low memory based on video DIP switches: EGA/VGA = 640K, MDA = 736K, CGA = 704K | 
+| `MDA_ATTR` | `1` | Filter MDA character attributes to improve visibility of MDA adapters or monitors with non-standard attributes or low contrast<br> `2`=allow all, `1`=intensity only, `0`=filter all |
+| `MUTE_TANDY` | `0` | On boot, mute power-on noise on Tandy 3 Voice or SN76489AN |
+| `OEM_FONT` | `0` | `1`=use OEM style CGA mode 4-6 font, `0`=clone style |
+| `OEM_KB_EXT` | `1` | Allow `EAh` cold reset byte from extended/enhanced keyboards |
+| `OPT_ROM_END` | `0FE00H` | Option ROM scan end segment. Default scan all segments between `C800`-`FD80` for option ROMs. |
+| `POST_CARD` | `0` | Enable POST codes on port `80H`, corresponding to [POST error beeps](https://github.com/640-KB/GLaBIOS/wiki/POST-Error-Messages) |
+| `POST_ERR_WAIT` | `1` | `1`=Wait for Any Key press to continue if there is a POST error<br>`0`=Only display error and continue booting |
+| `POST_HD_CHECK` | `1` | Enable POST hard drive drive count, size and geometry. |
+| `RAM_PARITY` | `1` | Enable RAM parity checking. |
 
 ### Advanced options
 

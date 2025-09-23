@@ -47,15 +47,15 @@ Some motherboards boot in Normal mode by default and the BIOS may or may not swi
 | `TURBO_TYPE` | Description |
 | :--- | :----- |
 | `TURBO_NONE` | standard 4.77 MHz |
-| `TURBO_STD` | standard PPI 61h (1=turbo, 0=normal) |
-| `TURBO_REV` | reversed PPI 61h (1=normal, 0=turbo) |
+| `TURBO_STD` | standard PPI `61h` (`1`=turbo, `0`=normal) |
+| `TURBO_REV` | reversed PPI `61h` (`1`=normal, `0`=turbo) |
 
 ### POST System Tests
 
 Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 
 | Option | Default | Description |
-| :------------------  | :--: | :------- |
+|------------------| :--: | :------- |
 | `POST_TEST_INST` | `0` | POST CPU Instruction/Flag Test |
 | `POST_TEST_DMA` | `1` | POST DMA Register Test |
 | `POST_TEST_DMA_TC0` | `1` | POST DMA Terminal Count Test |
@@ -65,24 +65,24 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 | `POST_TEST_CHK_ROM` | `1` | POST Checksum ROM |
 | `POST_TEST_FD` | `1` | POST Floppy Drive Test |
 | `POST_TEST_SEEK` | `1` | POST Seek Floppy Drives |
-| `POST_TEST_KB` | `1` | POST Keyboard Test (PKI) |
-| `POST_TEST_KEY` | `1` | POST Key Test (PKEY) |
+| `POST_TEST_KB` | `1` | POST Keyboard Test (`PKI`) |
+| `POST_TEST_KEY` | `1` | POST Key Test (`PKEY`) |
 
 ### Features and Options
 
 | Option | Default | Description |
-| :------------------  | :--: | :------- |
+|------------------| :--: | :------- |
 | `FDC_ADV_SEEK` | `1` | Advanced floppy seeking performance |
 | `FDC_ENABLE` | `1` | Enable INT 13h floppy support |
 | `FDC_IPL_SW` | `0` | Use IPL switch to enable/disable floppy |
 | `LIGHT_PEN` | `1` | INT 10h,4 light pen support |
 | `MAX_RAM_AUTO` | `0` | Auto-detect MAX_RAM from video DIP switches |
-| `MDA_ATTR` | `1` | Display MDA character attributes 2=all, 1=intensity only, 0=filter all |
+| `MDA_ATTR` | `1` | Display MDA character attributes<br> `2`=all, `1`=intensity only, `0`=filter all |
 | `MUTE_TANDY` | `0` | mute buzzing on Tandy 3 Voice |
-| `OEM_FONT` | `0` | 1=use OEM style font, 0=clone style |
+| `OEM_FONT` | `0` | `1`=use OEM style font, `0`=clone style |
 | `OEM_KB_EXT` | `1` | allow EAh reset byte on ext. keyboard |
-| `OPT_ROM_END` | `0FE00H` | Option ROM scan ending address (must be xx00) |
-| `POST_CARD` | `0` | enable POST codes on port 80H |
+| `OPT_ROM_END` | `0FE00H` | Option ROM scan ending address (must be aligned to 2K boundary) |
+| `POST_CARD` | `0` | enable POST codes on port `80H` |
 | `POST_ERR_WAIT` | `1` | Wait for Any Key press to continue if there is a POST error |
 | `POST_HD_CHECK` | `1` | Enable POST HD drive count and size |
 | `RAM_PARITY` | `1` | Enable RAM parity checking |
@@ -93,8 +93,8 @@ Enable/Disable POST tests (not all tests can be enabled due to 8K ROM space)
 Advanced Options (may void your warranty)
 
 | Option | Default | Description |
-| :------------------  | :--: | :------- |
-| `BASIC_ROM` | `1` | BASIC ROM support at 0F600h |
+|------------------| :--: | :------- |
+| `BASIC_ROM` | `1` | BASIC ROM support at `0F600h` |
 | `DRAM_REFRESH` | `18` | DRAM refresh divisor 1.193 MHz/18 = 66,287.87 Hz |
 | `EXP_UNIT` | `0` | Init 5161 I/O Expansion Unit |
 | `FD_AUTO_DETECT` | `0` | Auto-detect number of floppy drives |
@@ -105,9 +105,9 @@ Advanced Options (may void your warranty)
 | `FEATURE_BYTES` | `1` | include build options in build binary |
 | `INIT_AT_KBC` | `0` | Init AT type KB controller |
 | `INIT_V40` | `0` | Init V40 config registers |
-| `INT_19_BOOT_HD` | `0` | Try IPL to floppy then hard drive (80h) |
-| `KB_BUF_BDA` | `0` | 1=use BDA KB buffer ptrs (40:80-83) |
-| `KB_FILTER_SC` | `0` | Filter KB make/break code >= 70h |
+| `INT_19_BOOT_HD` | `0` | Try IPL to floppy then hard drive (`80h`) |
+| `KB_BUF_BDA` | `0` | 1=use BDA KB buffer ptrs (`40:80-83`) |
+| `KB_FILTER_SC` | `0` | Filter KB make/break code >= `70h` |
 | `KB_HLT_WAIT` | `1` | Halt CPU during KB wait |
 | `MBR_CHECK` | `0` | Verify magic number of DOS MBR at boot |
 | `MUSHROOM_HACK` | `0` | workaround delay if PIT is stopped |

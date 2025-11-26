@@ -26,7 +26,7 @@ You may also specify CPU and ARCH types on the command line:
 #### JWasm 2.20 or above:
 
 1. `JWASMD /Fl /Zm GLABIOS.ASM` (note: add `/Fl` to create the `.lst` listing file).  
-2. `JWLINK format DOS file GLABIOS.OBJ`  to build an EXE for GLA2ROM or `format raw bin` to create a binary file to skip to Alternative Step 3.2.
+2. `JWLINK format DOS file GLABIOS.OBJ`  to build an EXE for GLA2ROM or `format raw bin` to create a binary file and skip to Alternative Step 3.2.
 
 #### Create ROM binary:
 

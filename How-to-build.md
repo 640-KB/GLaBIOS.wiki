@@ -39,4 +39,4 @@ You may also specify CPU and ARCH types on the command line:
 
 ### MASM 6 / JWasm note:
 
-Due to differences between MASM 5 and MASM 6/JWasm, the MACROs that ensure that fixed ORGs are not exceeded [do not work correctly on MASM 6](https://github.com/640-KB/GLaBIOS/issues/31) and as a result it is possible to end up with a broken ROM build if certain build options are enabled together.  If you are experimenting with build options, it's recommended to build with MASM 5 to ensure there is sufficient code space for that custom build type.
+Due to [differences](https://baron-von-riedesel.github.io/JWasm/Html/Manual.html#FWDREFINMACRO) between MASM 5 and MASM 6/JWasm, the MACROs that ensure that fixed ORGs are not exceeded [do not work correctly on MASM 6](https://github.com/640-KB/GLaBIOS/issues/31) and as a result it is possible to end up with a broken ROM build if certain build options are enabled together.  If you are experimenting with build options, it's recommended to build with MASM 5 to ensure there is sufficient code space for that custom build type.

@@ -1,4 +1,4 @@
-GLaBIOS can be built using MASM 5, MASM 6.1, TASM 3.x or [JWasm](https://github.com/Baron-von-Riedesel/JWasm) 2.20+ / [jwlink](https://github.com/Baron-von-Riedesel/jwlink).
+GLaBIOS can be built using MASM 5, MASM 6.1, TASM 3.x or [JWasm](https://github.com/Baron-von-Riedesel/JWasm) 2.20+.
 
 See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for descriptions of all available configuration options.
 
@@ -25,8 +25,7 @@ You may also specify CPU and ARCH types on the command line:
 
 #### JWasm 2.20 or above:
 
-1. `JWASMD /Fl /Zm GLABIOS.ASM` (note: add `/Fl` to create the `.lst` listing file).  
-2. `JWLINK format DOS file GLABIOS.OBJ`  to build an EXE for GLA2ROM or `format raw bin` to create a binary file and skip to Alternative Step 3.2.
+1. `jwasm -Fl -Zm -bin GLABIOS.ASM` (or `/Fl /Zm` for DOS/Windows).  
 
 #### Create ROM binary:
 

@@ -7,7 +7,7 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 #### [JWasm 2.20](https://github.com/Baron-von-Riedesel/JWasm) or above:
 
 1. `jwasm -Fl -Zm -bin GLABIOS.ASM`
-2. `python gla2rom\gla2rom.py GLABIOS.BIN GLABIOS.ROM`
+2. `python gla2rom/gla2rom.py GLABIOS.BIN GLABIOS.ROM`
 
 #### MASM 5.x:
 

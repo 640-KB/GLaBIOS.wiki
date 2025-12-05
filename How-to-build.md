@@ -4,6 +4,11 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 
 ### Build Process:
 
+#### [JWasm 2.20](https://github.com/Baron-von-Riedesel/JWasm) or above:
+
+1. `jwasm -Fl -Zm -bin GLABIOS.ASM`
+2. `python gla2rom\gla2rom.py GLABIOS.BIN GLABIOS.ROM`
+
 #### MASM 5.x:
 
 1. `MASM GLABIOS;` (note: add `/L` to create the `.LST` listing file).  
@@ -14,27 +19,24 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 1.  `ML.EXE /I. /Zm /c GLABIOS.ASM` (note: add `/Fl` to create the `.lst` listing file)
 2. `LINK GLABIOS;`  Will create GLABIOS.EXE.
 
-You may also specify CPU and ARCH types on the command line:
+You may also specify [CPU](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#cpu-type) and [ARCH](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#target-architecture-preset) types on the command line:
 * MASM 5: `MASM /L /DCPU_TYPE="8" /DARCH_TYPE="T" GLABIOS;`
 * MASM 6: `ML.EXE /I. /Fl /Zm  /DCPU_TYPE='8' /DARCH_TYPE='T' /c GLABIOS.ASM` 
+* JWasm: `jwasm -Fl -Zm /DCPU_TYPE='8' /DARCH_TYPE='T' -bin GLABIOS.ASM`
 
 #### TASM:
 
 1. `TASM GLABIOS.ASM` (note: add `/l` or `/la` to create the `.lst` listing file).  
-2. `LINK GLABIOS;`  Using DOS `LINK.EXE` is recommended.
+2. `LINK GLABIOS;`  Using MS-DOS `LINK.EXE` is recommended.
 
-#### JWasm 2.20 or above:
-
-1. `jwasm -Fl -Zm -bin GLABIOS.ASM` (or `/Fl /Zm` for DOS/Windows).  
-
-#### Create ROM binary:
+##### Create binary (MASM/TASM) using GLA2ROM.COM (DOS):
 
 3. Run `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src` folder) to convert to an 8 KiB ROM file.
 
-**Alternate step 3:**
+##### Or edit output file manually:
 
-1. Convert EXE manually by removing the EXE header (the first 512 bytes of the EXE file) and extracting the last 8 KiB
-2. Calculate [8-bit checksum byte](https://en.wikipedia.org/wiki/Checksum#Sum_complement) and insert into relative file offset `1FFF` in GLABIOS.ROM. The low byte of sum of all bytes should equal `0`.
+3. Convert EXE by removing the EXE header (the first 512 bytes of the EXE file) and extracting the last 8 KiB
+4. Calculate [8-bit checksum byte](https://en.wikipedia.org/wiki/Checksum#Sum_complement) and insert into relative file offset `1FFF` in GLABIOS.ROM. The low byte of sum of all bytes should equal `0`.
 
 ### MASM 6 / JWasm note:
 

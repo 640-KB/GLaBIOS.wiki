@@ -19,11 +19,6 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 1.  `ML.EXE /I. /Zm /c GLABIOS.ASM` (note: add `/Fl` to create the `.lst` listing file)
 2. `LINK GLABIOS;`  Will create GLABIOS.EXE.
 
-You may also specify [CPU](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#cpu-type) and [ARCH](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#target-architecture-preset) types on the command line:
-* MASM 5: `MASM /L /DCPU_TYPE="8" /DARCH_TYPE="T" GLABIOS;`
-* MASM 6: `ML.EXE /I. /Fl /Zm  /DCPU_TYPE='8' /DARCH_TYPE='T' /c GLABIOS.ASM` 
-* JWasm: `jwasm -Fl -Zm -DCPU_TYPE="CPU_8088" -DARCH_TYPE="ARCH_5150" -bin GLABIOS.ASM`
-
 #### TASM:
 
 1. `TASM GLABIOS.ASM` (note: add `/l` or `/la` to create the `.lst` listing file).  
@@ -37,6 +32,12 @@ You may also specify [CPU](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#
 
 3. Convert EXE by removing the EXE header (the first 512 bytes of the EXE file) and extracting the last 8 KiB
 4. Calculate [8-bit checksum byte](https://en.wikipedia.org/wiki/Checksum#Sum_complement) and insert into relative file offset `1FFF` in GLABIOS.ROM. The low byte of sum of all bytes should equal `0`.
+
+> [!TIP]
+You may also specify [CPU](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#cpu-type) and [ARCH](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#target-architecture-preset) types on the command line:
+* MASM 5: `MASM /L /DCPU_TYPE="8" /DARCH_TYPE="T" GLABIOS;`
+* MASM 6: `ML.EXE /I. /Fl /Zm  /DCPU_TYPE='8' /DARCH_TYPE='T' /c GLABIOS.ASM` 
+* JWasm: `jwasm -Fl -Zm -DCPU_TYPE="CPU_8088" -DARCH_TYPE="ARCH_5150" -bin GLABIOS.ASM`
 
 ### MASM 6 / JWasm note:
 

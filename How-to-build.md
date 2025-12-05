@@ -22,7 +22,7 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 You may also specify [CPU](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#cpu-type) and [ARCH](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#target-architecture-preset) types on the command line:
 * MASM 5: `MASM /L /DCPU_TYPE="8" /DARCH_TYPE="T" GLABIOS;`
 * MASM 6: `ML.EXE /I. /Fl /Zm  /DCPU_TYPE='8' /DARCH_TYPE='T' /c GLABIOS.ASM` 
-* JWasm: `jwasm -Fl -Zm /DCPU_TYPE='8' /DARCH_TYPE='T' -bin GLABIOS.ASM`
+* JWasm: `jwasm -Fl -Zm -DCPU_TYPE="CPU_8088" -DARCH_TYPE="ARCH_5150" -bin GLABIOS.ASM`
 
 #### TASM:
 

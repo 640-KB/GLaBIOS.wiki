@@ -108,7 +108,7 @@ These options may be used by emulator developers or for specific hardware use ca
 | `FEATURE_BYTES` | `1` | Encodes flags for most configurable build options into ROM binary for future reference. |
 | `INIT_AT_KBC` | `0` | Init AT type KB controller. This is only necessary for EMM Homebrew and other projects that use an 8042 keyboard controller instead of PPI. |
 | `INIT_V40` | `0` | Init V40 config registers (only enable if V40 is installed) |
-| `INT_19_BOOT_HD` | `0` | Try IPL to floppy then hard drive (`80h`). This is only necessary if Hard Drive BIOS does not implement this behavior (very rare) |
+| `INT_19_BOOT_HD` | `0` | Try IPL to floppy then hard drive (`80h`). This is only necessary if Hard Drive BIOS does not provide it's own `INT 19h` bootstrap vector (example: Future Domain 950/TMC-850 SCSI adapter). |
 | `KB_BUF_BDA` | `0` | `1`=Use start/end keyboard buffer pointers in BDA (`40:80-83`) (additional code bytes)<br>`0`=use standard fixed offsets (possible though unlikely compatibility issues) |
 | `KB_FILTER_SC` | `0` | Filter KB make/break code >= `70h` for non-standard keyboards that send incompatible key scan codes (ex: Book8088) |
 | `KB_HLT_WAIT` | `1` | Halt (`HLT`) CPU during KB `INT 16h` wait for input (see `FDC_HLT_WAIT`) |

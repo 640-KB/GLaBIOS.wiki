@@ -24,4 +24,4 @@
 
 ### Media
 
-See [GLaBIOS in Action!](See-GLaBIOS-in-Action)
+[See GLaBIOS in Action!](See-GLaBIOS-in-Action)

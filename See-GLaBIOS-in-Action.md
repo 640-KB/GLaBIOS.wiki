@@ -24,11 +24,11 @@ Al explores using GLaBIOS and an option to the stock BIOS of a PC and also how i
 
 ### From [640KB](https://www.youtube.com/@640-KB)
 
+
+
+[![Day of the Tentacle on an XT?!](https://img.youtube.com/vi/7j6qU-og5Is/hqdefault.jpg)](https://youtube.com/playlist?list=PLAn2ixM3kHWAOIFkQyFbE60q5dq-_E6rD&si=fVsqKgJk9E73ko2z)
+
 https://youtube.com/playlist?list=PLAn2ixM3kHWAOIFkQyFbE60q5dq-_E6rD&si=fVsqKgJk9E73ko2z
-
-[![Day of the Tentacle on an XT?!](https://img.youtube.com/vi/7j6qU-og5Is/hqdefault.jpg)](https://youtu.be/7Nscn9gBMJQ?si=NYjidxpsFlQRpF0_)
-
-https://img.youtube.com/vi/7j6qU-og5Is/hqdefault.jpg
 
 Day of the Tentacle on an XT-class system running GLaBIOS. The recommended system for this game is a 386 - will it keep up?
 

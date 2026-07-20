@@ -6,7 +6,7 @@
 
 https://youtu.be/7Nscn9gBMJQ?si=NYjidxpsFlQRpF0_
 
-Adrian Black explores how GLaBIOS can be [customized](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) to boot a PC almost instantly by disabling almost all POST hardware tests.
+Adrian Black explores how GLaBIOS can be [customized](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) to boot a PC almost instantly by disabling (almost) all POST hardware tests.
 
 ---
 

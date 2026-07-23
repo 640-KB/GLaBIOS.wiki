@@ -2,13 +2,13 @@
 
 An [INT 16h Scan Code Reference](https://github.com/user-attachments/files/30316045/INT.16h.Scan.Code.List.v1.pdf) was created by documenting the INT 16h ASCII and scan codes produced for each key combination on known-complete reference BIOSes. This includes:
 * **Dedicated extended keys**: Standalone Insert, Delete and dedicated keys.
-* **Duplicated/moved keys**: Keypad `/` versus standard `/`, and keypad `*` versus standard `*`.
+* **Duplicated/moved keys**: Keypad `/` versus standard `? /`, and keypad `*` versus standard `8 *`.
 * **Modifier behaviors**: Distinct Left/Right Ctrl and Alt actions, and unique Shift combinations.
 * **Special hardware interrupts**: Print Screen, Pause/Break, SysRq, and Scroll Lock behavior.
 
 ### Why does it matter?
 
-Extended keyboard BIOS support became the industry standard during the AT era. Many software titles made use of the use of these features for advanced user interfaces, though these might not function as well using a BIOS without complete extended INT 16h support. Examples include:
+Extended keyboard BIOS support became the industry standard during the AT era. Many software titles made use of these features for advanced user interfaces, though these might not function as well using a BIOS without complete extended INT 16h support. Examples include:
 
 * **DOS 5+ EDIT / QBASIC**: Advanced editing shortcuts (e.g., `Shift` + `Arrow`, `Ctrl` + `Home/End`) may not work as expected depending on `NumLock` status.
 * **Norton Commander / Volkov Commander**: Some text selection/key combination shortcuts do not work, and function keys `F11` / `F12` are unrecognized.

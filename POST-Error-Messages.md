@@ -5,7 +5,7 @@ In the event of a detected hardware failure or configuration issue that prevents
 | Long | Short | Error | Action |
 | :---: | :--: | :---- | :----- |
 | 1 | 2	| CPU register test failure | Suspect CPU or motherboard
-| 1 | 3	| CPU instruction test failed | ""
+| 1 | 2	| CPU instruction test failed | ""
 | 1 | 4	| Build is V20 but not detected | V20 not installed. Replace with the 8088 version of GLaBIOS ROM
 | 2 | 2	| System BIOS ROM checksum error | Suspect ROM/EPROM/EEPROM chip
 | 2 | 3	| PIT counter 1 test failed | Suspect 8253/8254, not installed or incompatible chipset

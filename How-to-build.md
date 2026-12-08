@@ -21,7 +21,7 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 
 #### TASM:
 
-1. `TASM GLABIOS.ASM` (note: add `/l` or `/la` to create the `.lst` listing file).  
+1. `TASM /m2 GLABIOS.ASM` (note: add `/l` or `/la` to create the `.lst` listing file).  
 2. `LINK GLABIOS;`  Using MS-DOS `LINK.EXE` is recommended.
 
 ##### Create binary (MASM/TASM) using GLA2ROM.COM (DOS):

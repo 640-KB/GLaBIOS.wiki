@@ -22,6 +22,18 @@ Al explores using GLaBIOS and an option to the stock BIOS of a PC and also how i
 
 ---
 
+### From [Necroware](https://www.youtube.com/@necro_ware)
+
+#### This classic board is finally back in business
+
+[![Speed up your vintage PC by changing your DRAM refresh value with the GLaBIOS](https://img.youtube.com/vi/CV0xInHAYY8/hqdefault.jpg)](https://youtu.be/CV0xInHAYY8?si=q3OGxam7Ltixshx7)
+
+https://youtu.be/CV0xInHAYY8?si=q3OGxam7Ltixshx7
+
+Necroware revives a rare IBM 5160 XT mainboard by populating empty memory and BIOS sockets. After troubleshooting potential hardware issues, Necroware integrates modern replacement components and used GLaBIOS ROMs.
+
+---
+
 ### From [640KB](https://www.youtube.com/@640-KB)
 
 

@@ -1,4 +1,4 @@
-GLaBIOS can be built using MASM 5, MASM 6.1, TASM 3.x or [JWasm](https://github.com/Baron-von-Riedesel/JWasm) 2.20+.
+GLaBIOS can be built using MASM 5, MASM 6.1, TASM 3.x, [JWasm](https://github.com/Baron-von-Riedesel/JWasm) 2.20+ or [UASM](https://github.com/Terraspace/UASM).
 
 See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for descriptions of all available configuration options.
 
@@ -7,6 +7,11 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 #### [JWasm 2.20](https://github.com/Baron-von-Riedesel/JWasm) or above:
 
 1. `jwasm -Fl -Zm -bin GLABIOS.ASM`
+2. `python gla2rom/gla2rom.py GLABIOS.BIN GLABIOS.ROM`
+
+#### [UASM 2.61](https://github.com/Terraspace/UASM) or above:
+
+1. `uasm -Fl -Zm -bin GLABIOS.ASM`
 2. `python gla2rom/gla2rom.py GLABIOS.BIN GLABIOS.ROM`
 
 #### MASM 5.x:
@@ -38,7 +43,3 @@ You may also specify [CPU](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#
 * MASM 5: `MASM /L /DCPU_TYPE="8" /DARCH_TYPE="T" GLABIOS;`
 * MASM 6: `ML.EXE /I. /Fl /Zm  /DCPU_TYPE='8' /DARCH_TYPE='T' /c GLABIOS.ASM` 
 * JWasm: `jwasm -Fl -Zm -DCPU_TYPE="CPU_8088" -DARCH_TYPE="ARCH_5150" -bin GLABIOS.ASM`
-
-### MASM 6 / JWasm note:
-
-Due to [differences](https://baron-von-riedesel.github.io/JWasm/Html/Manual.html#FWDREFINMACRO) between MASM 5 and MASM 6/JWasm, the MACROs that ensure that fixed ORGs are not exceeded [do not work correctly on MASM 6](https://github.com/640-KB/GLaBIOS/issues/31) and as a result it is possible to end up with a broken ROM build if certain build options are enabled together.  If you are experimenting with build options, it's recommended to build with MASM 5 to ensure there is sufficient code space for that custom build type.

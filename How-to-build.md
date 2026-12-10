@@ -20,13 +20,13 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 2. `LINK GLABIOS;`  Will create GLABIOS.EXE. Requires 16-bit Segmented Executable Linker for Win32 (32-bit Incremental Linker will not work).
 3. `python gla2rom/gla2rom.py GLABIOS.EXE GLABIOS.ROM`
 
-#### MASM 5.x:
+#### MASM 5.x (DOS):
 
 1. `MASM GLABIOS;` (note: add `/L` to create the `.LST` listing file).  
 2. `LINK GLABIOS;`  Will create GLABIOS.EXE.
 3. `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src/gla2rom` folder)
 
-#### TASM:
+#### TASM 3.x (DOS):
 
 1. `TASM /m2 GLABIOS.ASM` (note: add `/l` or `/la` to create the `.lst` listing file).  
 2. `LINK GLABIOS;`  Using MS-DOS `LINK.EXE` is recommended.

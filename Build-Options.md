@@ -88,7 +88,7 @@ Enable/Disable POST tests
 
 | Option | Default | Description | Ver |
 |------------------| :--: | :------- | :-: |
-| `BASIC_ROM` | `1` | BASIC ROM support at `0F600h` | 0.1.0 |
+| `BASIC_ROM` | `1` | Scan for BASIC ROM at `0F600h` and boot to if no bootable disk devices or media. | 0.1.0 |
 | `CGA_SNOW_REMOVE` | `3` | CGA snow removal method:<br>`0`=snow, normal flashing, fastest<br>`1`=less snow, some flashing, medium fast<br>`2`=no snow, moderate flashing, fast<br>`3`=no snow, more flashing, quite fast | 0.1.0 |
 | `DETECT_GAM` <sup>0.8</sup> | `1` | Detect joystick (game) port on POST | 0.8 |
 | `FDC_ADV_SEEK` | `1` | Cache drive head position in memory to reduce FDC I/O for sequential reads on same track. Can significantly improve read performance. | 0.4.0 |
@@ -115,7 +115,7 @@ Enable/Disable POST tests
 
 | Option | Default | Description | Ver |
 |------------------| :--: | :------- | :-: |
-| `KB_EXT` <sup>0.8</sup> | `1` | Extended (101/102-key) keyboard support. May be set at assemble time using `/DKB_EXT_EN=1` or `0`. See [Extended Keyboard Support](https://github.com/640-KB/GLaBIOS/wiki/GLaBIOS-Extended-Keyboard-Support). | 0.8 |
+| `KB_EXT` <sup>0.8</sup> | `1` | Extended (101/102-key) `INT 16h AH=05, 10-12h` [Extended Keyboard Support](https://github.com/640-KB/GLaBIOS/wiki/GLaBIOS-Extended-Keyboard-Support). Due to the code size limitations of an 8K ROM, some POST screen features may be disabled. Optionally building GLaBIOS as a >= 9K ROM will allow all to fit. | 0.8 |
 | `KB_RESET` | `1` | Reset keyboard on POST: `1`=always, `2`=cold boot only, `0`=never (may not work with all keyboards) | 0.4.2 |
 | `KB_RESET_WAIT_MS` <sup>0.8</sup> | `1000` | Maximum wait for keyboard reset in ms. Timed by: `1`=PIT (accurate) `0`=CPU loop (estimate) | 0.8 |
 | `KB_RESET_TWICE` <sup>0.8</sup> | `1` | Reset the keyboard a second time during POST. Needed by some keyboards such as the IBM XT Model M (1390120), with `KB_RESET_HI`. | 0.8 |

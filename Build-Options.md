@@ -28,7 +28,7 @@ Set `ARCH_TYPE` to the defined preset type below inline in code or at assemble t
 | `ARCH_EMU` | `E` | 86Box/Emulators | Removes I/O wait times and hardware checks for additional speed. Not for real hardware. | 0.2.0 |
 | `ARCH_EHB` | `H` | [EMM Homebrew 8088](https://www.homebrew8088.com) || 0.2.0 |
 | `ARCH_BOOK88` | `B` | Book 8088 || 0.4.0 |
-| `ARCH_CPQ` <sup>0.8</sup> | `Q` | Compaq Portable | 0.8.0 |
+| `ARCH_CPQ` <sup>0.8</sup> | `Q` | Compaq Portable || 0.8.0 |
 
 ### Architecture Sub-Types
 

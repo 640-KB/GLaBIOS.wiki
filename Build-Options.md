@@ -116,7 +116,7 @@ Enable/Disable POST tests
 | Option | Default | Description | Ver |
 |------------------| :--: | :------- | :-: |
 | `KB_EXT` <sup>0.8</sup> | `1` | Extended (101/102-key) `INT 16h AH=05, 10-12h` [Extended Keyboard Support](https://github.com/640-KB/GLaBIOS/wiki/GLaBIOS-Extended-Keyboard-Support). Due to the code size limitations of an 8K ROM, some POST screen features may be disabled. Optionally building GLaBIOS as a >= 9K ROM will allow all to fit. | 0.8 |
-| `KB_RESET` | `1` | Reset keyboard on POST: `1`=always, `2`=cold boot only, `0`=never (may not work with all keyboards) | 0.4.2 |
+| `KB_RESET` | `1` | Reset keyboard on POST: `1`=always (standard for BIOSes), `2`=cold boot only, `0`=never (slightly faster POST, but may not work with all keyboards) | 0.4.2 |
 | `KB_RESET_WAIT_MS` <sup>0.8</sup> | `1000` | Maximum wait for keyboard reset in ms. Timed by: `1`=PIT (accurate) `0`=CPU loop (estimate) | 0.8 |
 | `KB_RESET_TWICE` <sup>0.8</sup> | `1` | Reset the keyboard a second time during POST. Needed by some keyboards such as the IBM XT Model M (1390120), with `KB_RESET_HI`. | 0.8 |
 | `KB_RESET_HI` <sup>0.8</sup> | `1` | `1`=Keyboard clock high during POST until the reset (needed by IBM XT Model M)<br>`0`=Hold keyboard clock low from PPI init (old behavior) | 0.8 |

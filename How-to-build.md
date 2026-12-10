@@ -14,29 +14,28 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 1. `uasm -Fl -Zm -bin GLABIOS.ASM`
 2. `python gla2rom/gla2rom.py GLABIOS.BIN GLABIOS.ROM`
 
-#### MASM 5.x:
-
-1. `MASM GLABIOS;` (note: add `/L` to create the `.LST` listing file).  
-2. `LINK GLABIOS;`  Will create GLABIOS.EXE.
-
 #### MASM 6:
 
 1.  `ML.EXE /I. /Zm /c GLABIOS.ASM` (note: add `/Fl` to create the `.lst` listing file)
 2. `LINK GLABIOS;`  Will create GLABIOS.EXE.
+3. `python gla2rom/gla2rom.py GLABIOS.BIN GLABIOS.ROM`
+
+#### MASM 5.x:
+
+1. `MASM GLABIOS;` (note: add `/L` to create the `.LST` listing file).  
+2. `LINK GLABIOS;`  Will create GLABIOS.EXE.
+3. `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src` folder)
 
 #### TASM:
 
 1. `TASM /m2 GLABIOS.ASM` (note: add `/l` or `/la` to create the `.lst` listing file).  
 2. `LINK GLABIOS;`  Using MS-DOS `LINK.EXE` is recommended.
+3. `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src` folder)
 
-##### Create binary (MASM/TASM) using GLA2ROM.COM (DOS):
+##### Or, instead of step 3 above, edit output file manually:
 
-3. Run `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src` folder) to convert to an 8 KiB ROM file.
-
-##### Or edit output file manually:
-
-3. Convert EXE by removing the EXE header (the first 512 bytes of the EXE file) and extracting the last 8 KiB
-4. Calculate [8-bit checksum byte](https://en.wikipedia.org/wiki/Checksum#Sum_complement) and insert into relative file offset `1FFF` in GLABIOS.ROM. The low byte of sum of all bytes should equal `0`.
+4. Convert EXE by removing the EXE header (the first 512 bytes of the EXE file) and extracting the last 8 KiB
+5. Calculate [8-bit checksum byte](https://en.wikipedia.org/wiki/Checksum#Sum_complement) and insert into relative file offset `1FFF` in GLABIOS.ROM. The low byte of sum of all bytes should equal `0`.
 
 > [!TIP]
 You may also specify [CPU](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#cpu-type) and [ARCH](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#target-architecture-preset) types on the command line:

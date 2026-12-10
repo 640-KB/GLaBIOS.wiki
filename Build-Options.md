@@ -84,7 +84,7 @@ Enable/Disable POST tests
 | `POST_TEST_KEY` | `1` | POST Key Test (`PKEY`), check for stuck keys | 0.2.5 |
 | `POST_TEST_RAM_SEG` <sup>0.8</sup> | `1` | Additional POST Test of RAM address lines A14-A19 for missing or stuck line. This can also detect ISA cards with incorrectly set/conflicting addresses. | 0.8 |
 
-### Features and Options
+### Features, Options and Personality Traits
 
 | Option | Default | Description | Ver |
 |------------------| :--: | :------- | :-: |
@@ -110,6 +110,7 @@ Enable/Disable POST tests
 | `RAM_PARITY` | `1` | Enable RAM parity checking. | 0.2.0 |
 | `RANDOM_TAGLINE` | `1` | Show a randomized pithy tagline. | 0.2.1 |
 | `UNITS_IEC` | `0` | Display units as `0`=period-correct "KB" or `1`=modern IEC "KiB" | 0.2.0 |
+| `BEEP_DEFAULT` | `BEEP_A5` | Pitch of system beep (default A5) as PIT divisor (see "Beepin' Tones" section in source) | 0.1 |
 
 ### Keyboard Options <sup>0.8</sup>
 

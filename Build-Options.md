@@ -78,10 +78,10 @@ Enable/Disable POST tests
 | `POST_TEST_PIC_REG` | `1` | POST PIC Register Test | 0.1.0 |
 | `POST_TEST_PIC_INT` | `1` | POST PIC Interrupt Test | 0.1.0 |
 | `POST_TEST_CHK_ROM` | `1` | POST Checksum ROM | 0.1.0 |
-| `POST_TEST_FD` | `1` | POST Floppy Drive Test | 0.2.0 |
-| `POST_TEST_SEEK` | `1` | POST Seek Floppy Drives | 0.2.0 |
-| `POST_TEST_KB` | `1` | POST Keyboard Test (`PKI`) | 0.2.0 |
-| `POST_TEST_KEY` | `1` | POST Key Test (`PKEY`) | 0.2.5 |
+| `POST_TEST_FD` | `1` | POST Floppy Drive Test: `1`=Seek or recal, `0`=No drive test | 0.2.0 |
+| `POST_TEST_SEEK` | `1` | POST Floppy Test Type: `1`=Multi-step floppy drive seek test on COLD boot, `0`=Recalibrate (seek to track 0) only | 0.2.0 |
+| `POST_TEST_KB` | `1` | POST Keyboard Test (`PKI`), verify keyboard reset | 0.2.0 |
+| `POST_TEST_KEY` | `1` | POST Key Test (`PKEY`), check for stuck keys | 0.2.5 |
 | `POST_TEST_RAM_SEG` <sup>0.8</sup> | `1` | Test RAM address lines A14-A19 for missing or stuck lines | 0.8 |
 
 ### Features and Options

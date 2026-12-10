@@ -89,6 +89,7 @@ Enable/Disable POST tests
 | Option | Default | Description | Ver |
 |------------------| :--: | :------- | :-: |
 | `BASIC_ROM` | `1` | Scan for BASIC ROM at `0F600h` and boot to if no bootable disk devices or media. | 0.1.0 |
+| `BEEP_DEFAULT` | `BEEP_A5` | Pitch of system beep (default A5) as PIT divisor (see "Beepin' Tones" section in source) | 0.1 |
 | `CGA_SNOW_REMOVE` | `3` | CGA snow removal method:<br>`0`=snow, normal flashing, fastest<br>`1`=less snow, some flashing, medium fast<br>`2`=no snow, moderate flashing, fast<br>`3`=no snow, more flashing, quite fast | 0.1.0 |
 | `DETECT_GAM` <sup>0.8</sup> | `1` | Detect joystick (game) port on POST | 0.8 |
 | `FDC_ADV_SEEK` | `1` | Cache drive head position in memory to reduce FDC I/O for sequential reads on same track. Can significantly improve read performance. | 0.4.0 |
@@ -110,7 +111,6 @@ Enable/Disable POST tests
 | `RAM_PARITY` | `1` | Enable RAM parity checking. | 0.2.0 |
 | `RANDOM_TAGLINE` | `1` | Show a randomized pithy tagline. | 0.2.1 |
 | `UNITS_IEC` | `0` | Display units as `0`=period-correct "KB" or `1`=modern IEC "KiB" | 0.2.0 |
-| `BEEP_DEFAULT` | `BEEP_A5` | Pitch of system beep (default A5) as PIT divisor (see "Beepin' Tones" section in source) | 0.1 |
 
 ### Keyboard Options <sup>0.8</sup>
 

@@ -17,7 +17,7 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 #### MASM 6:
 
 1.  `ML.EXE /I. /Zm /c GLABIOS.ASM` (note: add `/Fl` to create the `.lst` listing file)
-2. `LINK GLABIOS;`  Will create GLABIOS.EXE.
+2. `LINK GLABIOS;`  Will create GLABIOS.EXE. (Requires 16 bit Segmented Executable Linker, Incremental Linker will not work)
 3. `python gla2rom/gla2rom.py GLABIOS.BIN GLABIOS.ROM`
 
 #### MASM 5.x:

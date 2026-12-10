@@ -8,10 +8,10 @@ Options marked <sup>0.8</sup> are new or renamed in version 0.8.
 
 Set `CPU_TYPE` to enable compatible instructions to use during build time.  Selecting V20 enables the use of instructions that are specific to only the NEC V-series CPU.  If unsure, it is recommended to use `CPU_8088`.
 
-| `CPU_TYPE` | Code | Architecture | Description | Ver |
-| :--- | :-: | :---------- | :----- | :-: |
-| `CPU_8088` | `8` | Intel x86 | All Intel CPUs (8088, 8086, 80x86, NEC) | 0.1.0 |
-| `CPU_V20` | `V`| NEC V-series | NEC V20, V30, V40 only | 0.1.0 |
+| `CPU_TYPE` | Code | Architecture | Description |
+| :--- | :-: | :---------- | :----- |
+| `CPU_8088` | `8` | Intel x86 | All Intel CPUs (8088, 8086, 80x86, NEC) |
+| `CPU_V20` | `V`| NEC V-series | NEC V20, V30, V40 only |
 
 ### Target Architecture Preset
 

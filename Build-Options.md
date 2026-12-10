@@ -123,7 +123,7 @@ Enable/Disable POST tests
 | `KB_PAUSE_BRK` <sup>0.8</sup> | `1` (V20), `0` (8088) | `1`=Ctrl+Break during Pause only ends Pause (no `INT 1Bh`)<br>`0`=(Disabled on some 8088 builds due to lack of ROM space +5 bytes) | 0.8 |
 | `KB_ICNS_REP_CHK` <sup>0.8</sup> | `1` | Prevent key repeats on Lock and Insert keys if held | 0.8 |
 | `KB_KEY_BUF_EMPTY` <sup>0.8</sup> | `0` | `INT 16h` `AH=1/11h` return the last key even if the buffer is empty (OEM behavior) | 0.8 |
-| `KB_CTLALT_CS` <sup>0.8</sup> | `0` | Clear/set (not toggle) Ctrl and Alt flags, standard keyboard only. `0`=toggled (standard behavior), `1`=OEM behavior (+4 bytes) | 0.8 |
+| `KB_CTLALT_CS` <sup>0.8</sup> | `0` | BDA Ctrl and Alt flags behavior (standard keyboard only). `0`=Toggled (standard behavior), `1`=Cleared/set (+4 bytes) | 0.8 |
 | `MEEP_PIT` <sup>0.8</sup> | `1` | Timing for turbo toggle and POST error meeps `1`=Use PIT timing (always 40ms), `0`=Loop (approximate) | 0.8 |
 | `TURBO_KB_EOI` <sup>0.8</sup> | `1` | Send EOI before turbo toggle beeps, and block while beeping (typically only needed for AT2XT converters that don't correctly buffer keys). | 0.8 |
 | `EKB_EXT_RESET` <sup>0.8</sup> | `1` | `1`=Allow `EAh` cold reset byte from extended/enhanced keyboards, `0`=Expect only `AAh` (will cause some extended keyboards to give `Key` error on POST) | 0.4 |

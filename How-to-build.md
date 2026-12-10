@@ -24,13 +24,13 @@ See [Build Options](https://github.com/640-KB/GLaBIOS/wiki/Build-Options) for de
 
 1. `MASM GLABIOS;` (note: add `/L` to create the `.LST` listing file).  
 2. `LINK GLABIOS;`  Will create GLABIOS.EXE.
-3. `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src` folder)
+3. `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src/gla2rom` folder)
 
 #### TASM:
 
 1. `TASM /m2 GLABIOS.ASM` (note: add `/l` or `/la` to create the `.lst` listing file).  
 2. `LINK GLABIOS;`  Using MS-DOS `LINK.EXE` is recommended.
-3. `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src` folder)
+3. `GLA2ROM GLABIOS.EXE GLABIOS.ROM` (included in `src/gla2rom` folder)
 
 ##### Or, instead of step 3 above, edit output file manually:
 

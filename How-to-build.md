@@ -42,3 +42,8 @@ You may also specify [CPU](https://github.com/640-KB/GLaBIOS/wiki/Build-Options#
 * MASM 5: `MASM /L /DCPU_TYPE="8" /DARCH_TYPE="T" GLABIOS;`
 * MASM 6: `ML.EXE /I. /Fl /Zm  /DCPU_TYPE='8' /DARCH_TYPE='T' /c GLABIOS.ASM` 
 * JWasm: `jwasm -Fl -Zm -DCPU_TYPE="CPU_8088" -DARCH_TYPE="ARCH_5150" -bin GLABIOS.ASM`
+
+#### Flashing Tools and BASIC
+
+* **EPROM Sizing:** Standard GLaBIOS builds are **8 KB**. If your motherboard uses a 16 KB or 32 KB EPROM, either concatenate the 8 KB image multiple times to fill the chip or place it in the **topmost 8 KB block** (`0x6000–0x7FFF` on a 32 KB chip).
+* **Adding IBM ROM BASIC:** On 32 KB setups, place the top 24 KB of IBM's `U18` BASIC ROM at `0x0000–0x5FFF` and GLaBIOS at `0x6000–0x7FFF` [More info](https://minuszerodegrees.net/5160/motherboard/IBM%205160%20motherboard%20-%20U18%20and%20U19%20-%20GLaDISK.png).

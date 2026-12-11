@@ -15,6 +15,7 @@ In the event of a detected hardware failure or configuration issue that prevents
 | 3 | 1	| Base RAM (0-16KB) read/write error | First 16 KiB of memory is bad (cannot continue boot)
 | 4 | 1	| Base RAM (0-16KB) parity error | ""
 | 3 | 3	| Error loading video adapter ROM | Motherboard SW1 for custom/other video card but not installed or video adapter's ROM failed to load.
+| 3 | 4 | CGA/MDA video RAM test failed | Suspect CGA or MDA
 
 ## Post Error Messages
 

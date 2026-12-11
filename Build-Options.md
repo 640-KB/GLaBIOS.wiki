@@ -83,6 +83,7 @@ Enable/Disable POST tests
 | `POST_TEST_KB` | `1` | POST Keyboard Test (`PKI`), verify keyboard reset | 0.2.0 |
 | `POST_TEST_KEY` | `1` | POST Key Test (`PKEY`), check for stuck keys | 0.2.5 |
 | `POST_TEST_RAM_SEG` <sup>0.8</sup> | `1` | Additional POST Test of RAM address lines A14-A19 for missing or stuck line. This can also detect ISA cards with incorrectly set/conflicting addresses. | 0.8 |
+| `POST_TEST_VID_MEM` <sup>0.8</sup> | `0` | POST Test CGA/MDA video RAM | 0.8 |
 
 ### Features, Options and Personality Traits
 

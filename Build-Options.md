@@ -122,7 +122,7 @@ Enable/Disable POST tests
 | `KB_RESET_WAIT_MS` <sup>0.8</sup> | `1000` | Maximum wait for keyboard reset in ms,  timed by PIT (accurate). If `0`, timed by CPU loop (estimate) | 0.8 |
 | `KB_RESET_TWICE` <sup>0.8</sup> | `1` | Reset the keyboard a second time during POST. Needed by some keyboards such as the IBM XT Model M (1390120), with `KB_RESET_HI`. | 0.8 |
 | `KB_RESET_HI` <sup>0.8</sup> | `1` | `1`=Keyboard clock high during POST until the reset (needed by IBM XT Model M)<br>`0`=Hold keyboard clock low from PPI init (old behavior) | 0.8 |
-| `KB_PAUSE_BRK` <sup>0.8</sup> | `1` (V20), `0` (8088) | `1`=Ctrl+Break during Pause only ends Pause (no `INT 1Bh`)<br>`0`=(Disabled on some 8088 builds due to lack of ROM space +5 bytes) | 0.8 |
+| `KB_PAUSE_BRK` <sup>0.8</sup> | `1` | `1`=Ctrl+Break during Pause only ends Pause (no `INT 1Bh`)`0`=(+5 bytes - disable ONLY if bytes are required) | 0.8 |
 | `KB_ICNS_REP_CHK` <sup>0.8</sup> | `1` | Prevent key repeats on Lock and Insert keys if held | 0.8 |
 | `KB_KEY_BUF_EMPTY` <sup>0.8</sup> | `0` | `INT 16h` `AH=1/11h` return the last key even if the buffer is empty (OEM behavior) | 0.8 |
 | `KB_CTLALT_CS` <sup>0.8</sup> | `0` | BDA Ctrl and Alt flags behavior (standard keyboard only). `0`=Toggled (standard behavior), `1`=Cleared/set (+4 bytes) | 0.8 |
@@ -134,7 +134,7 @@ Enable/Disable POST tests
 | `EKB_INT_15` <sup>0.8</sup> | `1` | Enable `INT 15h, AH=4Fh`, Extended keyboard intercept. | 0.8 |
 | `EKB_INT_15_CONF` <sup>0.8</sup> | `1` | Enable `INT 15h, AH=C0h`, System Configuration table (used by DOS and some extended keyboard software). | 0.8 |
 | `EKB_INT_SR` <sup>0.8</sup> | `1` | Enable `INT 15h, AH=85h`, SysRq key handling. | 0.8 |
-| `EKB_E1_PAUSE` <sup>0.8</sup> | `0` | Ctrl+Pause sequence handling of lost `E1` byte (disabled on some builds due to ROM space). | 0.8 |
+| `EKB_E1_PAUSE` <sup>0.8</sup> | `1` | Ctrl+Pause sequence handling of lost `E1` byte (disable only if bytes are needed). | 0.8 |
 | `EKB_INT_16_CHK_AH` <sup>0.8</sup> | `1` | Check for valid `INT 16h` function number (+5 bytes) | 0.8 |
 | `EKB_XTRA_KEY` <sup>0.8</sup> | `1` | Handle the 102-key International/OEM "extra" key | 0.8 |
 | `EKB_CA_HOLD` <sup>0.8</sup> | `1` | Keep Ctrl/Alt set in keyboard flags if either left or right key is held | 0.8 |
